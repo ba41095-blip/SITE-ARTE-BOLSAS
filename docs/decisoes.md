@@ -2,6 +2,13 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-24: Direção visual
+
+- **Decisão:** fundo claro, como na Lumiá. As cores do logo entram só nos destaques: vermelho-laranja (#FD1506 / #FF8904) no botão Comprar, nos selos e na faixa de avisos, e azul (#0000FF) nos títulos e no preço no Pix.
+- **Logo:** sem o slogan "Vendendo sempre + barato" (`assets/marca/arte-bolsas-logo-sem-slogan.png`).
+- **Da Lumiá copiamos:** o esqueleto, a ordem das seções e o design da página de produto (ver `docs/referencias/lumia/`). Cores e fontes dela ficam de fora.
+- **Instagram (captura em `docs/referencias/instagram/`):** 19,8 mil seguidores, 496 posts. Bio: "Tudo o que você ama em um só lugar!". Destaques: Volta às Aulas, Black Arte, Localização, Contato, Acessórios, Maquiagens, Papelaria.
+
 ## 2026-12-24: Modelo de construção e revisão do plano
 
 - **Decisão:** trabalhar sobre o tema Ipanema (por seções), já publicado na loja, usando rascunhos editados pelo conector Nuvemshop. Nada de tema programado do zero nem de headless.
