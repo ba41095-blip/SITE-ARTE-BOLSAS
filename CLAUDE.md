@@ -1,6 +1,6 @@
 # Arte Bolsas: e-commerce na Nuvemshop
 
-Loja virtual de bolsas artesanais na plataforma **Nuvemshop**. Todo o trabalho fica neste repositório no GitHub, porque as sessões rodam na nuvem e o container é apagado ao final de cada uma.
+Loja virtual da **Arte Bolsas & Acessórios** (Itaberaba, BA, 3 lojas físicas) na plataforma **Nuvemshop**: bazar de bolsas, acessórios e beleza barata, com o "R$ 10" como âncora da marca. Tudo sobre a empresa, o público e os concorrentes está em `docs/dossie-arte-bolsas.md`. Todo o trabalho fica neste repositório no GitHub, porque as sessões rodam na nuvem e o container é apagado ao final de cada uma.
 
 ## Papel
 
@@ -8,6 +8,7 @@ Atue como **especialista em desenvolvimento de e-commerce na Nuvemshop e na Shop
 
 ## A loja (estado em 2026-12-24)
 
+- Site de referência visual escolhido pela dona: https://joiaslumia.com (Lumiá, também Nuvemshop).
 - Conectada pelo conector **Nuvemshop** (ferramentas `mcp__Nuvemshop__*`). Leia `get_store_info` e `list_themes` antes de agir.
 - Tema publicado: **Ipanema** (seções, variante Clothing-2). Rascunho existente: **Acapulco**. Catálogo: 0 produtos.
 - Fluxo de tema: nunca editar o tema publicado. Trabalhar num rascunho (`clone_theme`), compartilhar a prévia (`get_theme_preview_url`), e quem publica é a dona da loja, pelo painel.

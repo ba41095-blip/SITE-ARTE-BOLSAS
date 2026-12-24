@@ -158,3 +158,4 @@ Estes ajustes valem por cima das seções 3 e 4. O resumo atualizado das fases e
    - `humanizer` é calibrado para inglês. Usar como filtro de estilo e fechar sempre com `copy-editing`.
 6. **Receitas do conector Nuvemshop** entram no fluxo: `store-setup` (dados da marca), `store-design` (cores, fontes, cabeçalho, rodapé, home) e `logo-options` (logo).
 7. **Papel do Claude:** especialista em e-commerce Nuvemshop e Shopify. A Shopify serve só como referência de padrões. A loja fica na Nuvemshop.
+8. **Correção de premissa (dossiê recebido).** As seções 3 e 4 partiam de uma suposição: "bolsas artesanais". Ela estava errada. A Arte Bolsas é um **bazar popular** de bolsas, acessórios e beleza a R$ 10, com 3 lojas físicas em Itaberaba (BA). Onde este plano fala em "artesanal", vale o que está em `docs/dossie-arte-bolsas.md`.
