@@ -77,3 +77,32 @@ Avaliações com foto (precisam de app), pixel da Meta e GA4, SEO e textos finai
 ## Critério de pronto
 
 Prévia do rascunho conferida no celular (390 px) e no desktop (1366 px) com Playwright: todas as seções da tabela aparecem na ordem, sem nenhum texto de exemplo do tema.
+
+---
+
+## Revisão 1 (24/12/2026): MVP para mostrar à dona
+
+**Pedido:** o foco é **bolsas e produtos de ticket maior**. A loja não pode parecer amadora: tem que estar acima da média, à altura de uma marca com muitos anos de mercado. Todos os banners e imagens são recriados. Por enquanto é um **MVP para a dona ver como ficaria**.
+
+**O que muda em relação à versão anterior:**
+- "Tudo por R$ 10" deixa a vitrine principal e vira só mais um departamento no menu. Sai também o "preço de bazar" dos textos.
+- Visual mais sóbrio: fundo branco e bege-claro, fotos editoriais e muito respiro. O vermelho fica só no botão Comprar e nos selos. O azul fica nos detalhes.
+- Imagens geradas por IA servem **só para a demonstração**. Antes do lançamento, entram fotos reais dos produtos da loja.
+
+**Home do MVP, de cima para baixo:**
+
+1. Faixa de avisos
+2. Cabeçalho com menu de departamentos: Bolsas · Mochilas · Malas de viagem · Carteiras · Acessórios · Beleza
+3. **Banner principal** com 3 slides: Coleção de bolsas, Malas de viagem e Presentes
+4. **Departamentos**: grade de 6 imagens com o nome de cada um
+5. **Mais vendidas** (carrossel de produtos)
+6. **Banner duplo**: "Para o dia a dia" e "Para viajar"
+7. **Lançamentos** (carrossel)
+8. Faixa de confiança (4 ícones)
+9. **Sobre a Arte Bolsas**: foto e texto da história, com as 3 lojas
+10. **Perguntas frequentes**: entrega, retirada, troca, pagamento e prazo
+11. Rodapé com as páginas institucionais: Sobre nós, Trocas e devoluções, Perguntas frequentes, Política de privacidade e Contato
+
+**Limites do MVP:**
+- As páginas institucionais são criadas pela dona no painel. Este conector não cria páginas.
+- Com o catálogo vazio, os carrosséis mostram "Produto de exemplo, R$ 1.000". Para a demonstração convencer, precisam de produtos de vitrine.
