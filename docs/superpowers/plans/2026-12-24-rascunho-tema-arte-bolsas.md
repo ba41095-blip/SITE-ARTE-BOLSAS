@@ -112,3 +112,17 @@ Rascunho 15176930, revisão `fedd4a4aaf1c74c5efff53680c2d6f55`. Capturas: `docs/
 **Conferência:** prévia 200 em 1366 e 390 px, scrollWidth igual à janela; as 6 páginas de departamento e uma página de produto respondem 200. No meu ambiente, as imagens só aparecem forçando o carregamento, porque o script do tema vem de um servidor bloqueado aqui. Os arquivos de imagem respondem 200 no CDN da loja.
 
 **Pendências da dona:** ativar o Pix com desconto (a home e o FAQ já falam dele) e a retirada nas 3 lojas; montar o menu principal com os departamentos; criar as páginas institucionais; autorizar o envio do logo.
+
+## Páginas internas e logo (24/12/2026)
+
+Rascunho 15176930, revisão `e88716be2b63177f2f0c8d76ce837b37`.
+
+- Departamento (`category.json`): faixa de confiança no fim da lista.
+- Carrinho (`cart.json`): faixa de confiança e vitrine "Leve junto".
+- Contato (`contact.json`): bloco "Nossas lojas em Itaberaba (BA)" com os 3 endereços, antes do formulário.
+- Página 404: título da vitrine "Veja o que separamos para você".
+- Rodapé: saiu o bloco vazio "Métodos de envio".
+- Produtos de demonstração com estoque 20, para não aparecer "Restam apenas 5 em estoque!".
+- Perfil da loja (tipo e descrição) gravado.
+- Logo: `assets/marca/arte-bolsas-logo-circulo.png` (sem slogan, círculo com fundo transparente, 600 px) enviado à biblioteca de mídia como `@media-lib:a0ce0805-f36e-4e8d-ae23-b861d3885752`. O conector não tem ferramenta para definir o logo da loja: a dona escolhe essa imagem no painel. Altura no cabeçalho já ajustada (72 px no computador, 48 px no celular).
+- Pix com 10%: o conector não configura meios de pagamento. Fica no painel, em Pagamentos.

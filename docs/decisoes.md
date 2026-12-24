@@ -2,6 +2,11 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-24: Logo, páginas internas e Pix
+
+- Logo oficial da loja: versão sem slogan, recortada em círculo (`assets/marca/arte-bolsas-logo-circulo.png`).
+- Pix com 10% de desconto, decidido pela dona. A ativação é feita no painel; o tema já mostra o preço com desconto quando o meio de pagamento tiver o desconto configurado.
+
 ## 2026-12-24: MVP da home para mostrar à dona
 
 - Foco em bolsas e ticket maior. "Tudo por R$ 10" sai da vitrine da home.
