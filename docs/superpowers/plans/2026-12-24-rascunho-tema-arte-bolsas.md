@@ -82,3 +82,33 @@ Fora agora, por falta de dados: grade de departamentos (catálogo sem categorias
 - Corrigido na conferência: título do banner cortado no celular (agora 52 px no desktop e 28 px no celular).
 - Seção do Instagram retirada da home: sem conta conectada, ela deixa só um espaço vazio. Volta quando a dona conectar o Instagram no painel.
 - Logo ainda não aparece: o cabeçalho mostra o nome da loja. Enviar o logo muda a loja inteira, não só o rascunho, e por isso depende de autorização da dona.
+
+## Resultado da Revisão 1: MVP para a dona (24/12/2026)
+
+Rascunho 15176930, revisão `fedd4a4aaf1c74c5efff53680c2d6f55`. Capturas: `docs/referencias/rascunho/home-desk-mvp.jpg` e `home-mob-mvp.jpg`.
+
+**Home, na ordem:** banner principal (3 slides: bolsas, malas, presentes) → "Compre por departamento" (6 quadros: Bolsas, Mochilas, Malas de viagem, Carteiras, Acessórios, Beleza) → Mais vendidas → banner duplo (dia a dia / viajar) → Bolsas em destaque (só a categoria Bolsas) → faixa de confiança → Sobre (foto + 3 endereços) → Perguntas frequentes (5). Saíram "Tudo por R$ 10" e "preço de bazar".
+
+**Imagens:** 13 geradas por IA (ElevenLabs, gpt-image-2.5, ~1.800 créditos; uma a mais que as 12 aprovadas: o 7º quadro de departamento) e enviadas à biblioteca de mídia da loja. Só para demonstração: trocar por fotos reais antes do lançamento.
+
+| Uso | Referência |
+|---|---|
+| Slide bolsas | @media-lib:944f1cee-4837-456f-9e32-b281114e8656 |
+| Slide malas | @media-lib:5a371a66-2392-4bb8-b6b1-3dc1d8f4225c |
+| Slide presentes | @media-lib:bbc4ed89-160f-4db9-89ab-a331b9569593 |
+| Dep. Bolsas | @media-lib:99336d7c-aeac-4899-8405-2db5fe6ef5ee |
+| Bolsa preta (só produto) | @media-lib:26dcfa4c-ef9b-40cb-93aa-a3038c8e3904 |
+| Dep. Mochilas | @media-lib:92270bac-61d2-4797-ab74-abac54d78eef |
+| Dep. Malas | @media-lib:d277ac01-38bd-43eb-9366-c7106f58a01d |
+| Dep. Carteiras | @media-lib:cf8f2428-bb01-409a-a2ad-6ce5213f9de3 |
+| Dep. Acessórios | @media-lib:459d6d85-45e0-4634-ae78-d0de00a61e63 |
+| Dep. Beleza | @media-lib:feec1b81-da9c-421e-816e-c430e7e37fff |
+| Duplo dia a dia | @media-lib:d2d6dbd1-3f50-4236-a640-514c018c5558 |
+| Duplo viajar | @media-lib:d53a1162-03d4-463c-8c3d-d874d6febeb3 |
+| Sobre | @media-lib:316c0e28-ee58-4ff7-a97f-18211735f868 |
+
+**Catálogo de demonstração (publicado na loja, ainda não lançada):** 8 produtos, todos com "[DEMONSTRAÇÃO ...]" no início da descrição. Apagar antes do lançamento. A etiqueta "demo" não foi gravada pela API, então use o texto da descrição para achá-los. IDs: 390223809, 390223816, 390223820, 390223825, 390223827, 390223833, 390223837, 390223843. Categorias criadas: Bolsas (42753805), Mochilas (42753808), Malas de viagem (42753809), Carteiras (42753821), Beleza (42753822), Acessórios (42753823).
+
+**Conferência:** prévia 200 em 1366 e 390 px, scrollWidth igual à janela; as 6 páginas de departamento e uma página de produto respondem 200. No meu ambiente, as imagens só aparecem forçando o carregamento, porque o script do tema vem de um servidor bloqueado aqui. Os arquivos de imagem respondem 200 no CDN da loja.
+
+**Pendências da dona:** ativar o Pix com desconto (a home e o FAQ já falam dele) e a retirada nas 3 lojas; montar o menu principal com os departamentos; criar as páginas institucionais; autorizar o envio do logo.

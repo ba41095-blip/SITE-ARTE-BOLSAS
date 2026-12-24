@@ -2,6 +2,14 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-24: MVP da home para mostrar à dona
+
+- Foco em bolsas e ticket maior. "Tudo por R$ 10" sai da vitrine da home.
+- Imagens geradas por IA servem só para a demonstração e serão trocadas por fotos reais antes do lançamento.
+- 8 produtos e 6 categorias de demonstração criados e publicados na loja, que ainda não foi lançada. Os produtos são apagados antes do lançamento; as categorias ficam.
+- A segunda vitrine passou a mostrar só a categoria Bolsas, para não repetir "Mais vendidas".
+- Os textos passaram por copywriting, humanizer e copy-editing, sem números, prazos ou provedores inventados.
+
 ## 2026-12-24: Direção visual
 
 - **Decisão:** fundo claro, como na Lumiá. As cores do logo entram só nos destaques: vermelho-laranja (#FD1506 / #FF8904) no botão Comprar, nos selos e na faixa de avisos, e azul (#0000FF) nos títulos e no preço no Pix.
