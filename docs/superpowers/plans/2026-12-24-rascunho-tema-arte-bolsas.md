@@ -33,16 +33,16 @@
 
 **Arquivo:** `config/settings_data.json` (via `json_set`)
 
-- [ ] Definir em `/settings/…`: `background_color #FFFFFF`, `text_color #2B2B2B`, `accent_color #0000FF`, `primary_button_background_color #E01005`, `primary_button_foreground_color #FFFFFF`, `primary_button_border_radius 8`, `secondary_button_foreground_color #0000FF`, `secondary_button_border_radius 8`, `primary_label_background_color #E01005`, `primary_label_foreground_color #FFFFFF`, `secondary_label_background_color #0000FF`, `secondary_label_foreground_color #FFFFFF`, `primary_label_border_radius 4`, `secondary_label_border_radius 4`, `header_background_color #FFFFFF`, `header_foreground_color #2B2B2B`, `featured_link_color #E01005`, `footer_background_color #F5F5F5`, `footer_foreground_color #2B2B2B`, `stock_foreground_color #E01005`, `headings_font`, `body_font`, `headings_size 40`, `promotion_labels_position over`, `labels_on_image_position top`, `product_sku false`.
-- [ ] Verificar: `get_theme_file config/settings_data.json` devolve os valores.
+- [x] Definir em `/settings/…`: `background_color #FFFFFF`, `text_color #2B2B2B`, `accent_color #0000FF`, `primary_button_background_color #E01005`, `primary_button_foreground_color #FFFFFF`, `primary_button_border_radius 8`, `secondary_button_foreground_color #0000FF`, `secondary_button_border_radius 8`, `primary_label_background_color #E01005`, `primary_label_foreground_color #FFFFFF`, `secondary_label_background_color #0000FF`, `secondary_label_foreground_color #FFFFFF`, `primary_label_border_radius 4`, `secondary_label_border_radius 4`, `header_background_color #FFFFFF`, `header_foreground_color #2B2B2B`, `featured_link_color #E01005`, `footer_background_color #F5F5F5`, `footer_foreground_color #2B2B2B`, `stock_foreground_color #E01005`, `headings_font`, `body_font`, `headings_size 40`, `promotion_labels_position over`, `labels_on_image_position top`, `product_sku false`.
+- [x] Verificar: `get_theme_file config/settings_data.json` devolve os valores.
 
 ### Tarefa 2: cabeçalho e faixa de avisos
 
 **Arquivo:** `templates/layout/header.json` (via `content`)
 
-- [ ] `navigation_bar`: fundo `#E01005`; 3 itens `nav-icon-text-item` (ícones `store`, `cash`, `whatsapp`) com: "Retire grátis em uma das 3 lojas", "Desconto pagando no Pix", "Atendimento pelo WhatsApp".
-- [ ] `header`: `logo_position_desktop left`, `nav_position_desktop below_logo`, fundo branco; utilitários `format icons_text`, `search_type expanded`, `use_different_mobile_search true`, `search_type_mobile expanded`, `icon_foreground_color #0000FF`; navegação centralizada.
-- [ ] Verificar: arquivo relido sem chaves `t:`.
+- [x] `navigation_bar`: fundo `#E01005`; 3 itens `nav-icon-text-item` (ícones `store`, `cash`, `whatsapp`) com: "Retire grátis em uma das 3 lojas", "Desconto pagando no Pix", "Atendimento pelo WhatsApp".
+- [x] `header`: `logo_position_desktop left`, `nav_position_desktop below_logo`, fundo branco; utilitários `format icons_text`, `search_type expanded`, `use_different_mobile_search true`, `search_type_mobile expanded`, `icon_foreground_color #0000FF`; navegação centralizada.
+- [x] Verificar: arquivo relido sem chaves `t:`.
 
 ### Tarefa 3: home na ordem da Lumiá
 
@@ -52,25 +52,33 @@ Ordem: `destaques` (product-list, slider, 4 col.) → `confianca` (icon-text, 4 
 
 Fora agora, por falta de dados: grade de departamentos (catálogo sem categorias) e depoimentos (aguardando prints reais). Entram quando a dona enviar.
 
-- [ ] Gravar e reler o arquivo.
+- [x] Gravar e reler o arquivo.
 
 ### Tarefa 4: rodapé
 
 **Arquivo:** `templates/layout/footer.json` (via `content`)
 
-- [ ] Bloco institucional com descrição da loja e `show_contact true`; um único menu "Navegue" (`navigation`); remover menus duplicados.
+- [x] Bloco institucional com descrição da loja e `show_contact true`; um único menu "Navegue" (`navigation`); remover menus duplicados.
 
 ### Tarefa 5: página de produto
 
 **Arquivo:** `templates/pages/product.json` (via `json_set`)
 
-- [ ] `product_media`: `format slider`, `show_thumbnails true`, `thumbnail_position left`.
-- [ ] Selos (`purchase_info`): troca → "Troca na loja física" / "Troque em qualquer uma das 3 lojas em Itaberaba"; segurança → "Compra segura" / "Seus dados ficam protegidos".
-- [ ] Títulos: "Compre junto", "Combina com", "Produtos similares".
-- [ ] Fica para depois: botão "Tirar dúvida no WhatsApp" (falta o número de vendas). Entra como bloco `code` quando a dona informar o número.
+- [x] `product_media`: `format slider`, `show_thumbnails true`, `thumbnail_position left`.
+- [x] Selos (`purchase_info`): troca → "Troca na loja física" / "Troque em qualquer uma das 3 lojas em Itaberaba"; segurança → "Compra segura" / "Seus dados ficam protegidos".
+- [x] Títulos: "Compre junto", "Combina com", "Produtos similares".
+- [x] Fica para depois: botão "Tirar dúvida no WhatsApp" (falta o número de vendas). Entra como bloco `code` quando a dona informar o número.
 
 ### Tarefa 6: conferência
 
-- [ ] Playwright na prévia, 390 px e 1366 px, home e uma página de produto (se não houver produto, só a home).
-- [ ] Procurar textos de exemplo no HTML ("Seu texto aqui", "Lorem").
-- [ ] Salvar capturas em `docs/referencias/rascunho/` e fazer commit.
+- [x] Playwright na prévia, 390 px e 1366 px, home e uma página de produto (se não houver produto, só a home).
+- [x] Procurar textos de exemplo no HTML ("Seu texto aqui", "Lorem").
+- [x] Salvar capturas em `docs/referencias/rascunho/` e fazer commit.
+
+## Resultado (24/12/2026)
+
+- Prévia 200 em 1366 px e 390 px, sem rolagem lateral (scrollWidth = largura da janela).
+- Nenhum texto de exemplo do tema. "Produto de exemplo" vem da Nuvemshop porque o catálogo está vazio e some quando houver produtos.
+- Corrigido na conferência: título do banner cortado no celular (agora 52 px no desktop e 28 px no celular).
+- Seção do Instagram retirada da home: sem conta conectada, ela deixa só um espaço vazio. Volta quando a dona conectar o Instagram no painel.
+- Logo ainda não aparece: o cabeçalho mostra o nome da loja. Enviar o logo muda a loja inteira, não só o rascunho, e por isso depende de autorização da dona.
