@@ -6,7 +6,7 @@ Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decis
 
 - A dona pediu logo não redondo, na proporção 300 x 90. Substitui o círculo nos usos do site.
 - O símbolo "AB" foi redesenhado em vetor sobre o original, com a mesma forma. Saíram o círculo, o degradê, os contornos e a sombra, que somem ou borram em tamanho pequeno.
-- 3 opções em `assets/marca/logo-horizontal/` (SVG e PNG 1200x360, transparente): A elegante, B colorida, C placa vermelha. **Aplicada no rascunho: A** (recomendação: combina com o ticket maior). Falta a dona escolher.
+- 3 opções em `assets/marca/logo-horizontal/` (SVG e PNG 1200x360, transparente): A elegante, B colorida, C placa vermelha. **Escolhida: A**, já aplicada no rascunho. Arquivos finais: `assets/marca/logo-oficial.svg` e `.png`; só o símbolo, para o ícone da aba e redes: `assets/marca/icone-oficial.svg` e `.png`.
 - Cores: azul #0000FF, vermelho #E01005, grafite #1E1E24, amarelo #FFD400 (só na C). Letras: Poppins (A e C) e Outfit (B), já convertidas em curvas.
 - Tamanhos no site: 300x90 no computador, 200x60 no tablet, 173x52 no celular.
 - Na biblioteca de mídia: `@media-lib:1fdd6fc4-390f-4e08-ba69-8c58b8d3c964` (opção A). Rascunho 15176930, revisão `535094da971ad88ad8f50319428adf57`.
