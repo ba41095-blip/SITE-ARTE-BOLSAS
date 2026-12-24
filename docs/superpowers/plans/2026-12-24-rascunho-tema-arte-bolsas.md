@@ -126,3 +126,21 @@ Rascunho 15176930, revisão `e88716be2b63177f2f0c8d76ce837b37`.
 - Perfil da loja (tipo e descrição) gravado.
 - Logo: `assets/marca/arte-bolsas-logo-circulo.png` (sem slogan, círculo com fundo transparente, 600 px) enviado à biblioteca de mídia como `@media-lib:a0ce0805-f36e-4e8d-ae23-b861d3885752`. O conector não tem ferramenta para definir o logo da loja: a dona escolhe essa imagem no painel. Altura no cabeçalho já ajustada (72 px no computador, 48 px no celular).
 - Pix com 10%: o conector não configura meios de pagamento. Fica no painel, em Pagamentos.
+
+## Logo, nome e acabamento (24/12/2026)
+
+Rascunho 15176930, revisão `24dc994b75347fb593499eb242f17d85`.
+
+O conector não define o logo oficial, não troca o nome da loja e não edita menus. Os três foram resolvidos **só no visual do rascunho**, em `config/settings_data.json` → `css_code`, em blocos numerados:
+
+1. Logo e nome no cabeçalho e no rodapé. Some sozinho quando o logo oficial for enviado no painel (depende de `#no-logo`).
+2. Nome no copyright. Apagar depois de trocar o nome da loja no painel (o ano 2026 é fixo).
+3. Departamentos no cabeçalho do computador, no lugar do menu Início/Produtos/Contato. Apagar depois de montar o menu no painel.
+
+O nome provisório "Loja do(a) P8wj7pj9yn" continua no título da aba, no Google, nos dados estruturados, no checkout e nos e-mails até a troca no painel.
+
+Também mudou: "10% de desconto no Pix" na barra, na faixa de confiança, na página de produto e no FAQ; selos "10% de desconto no Pix" e "Retire na loja" no produto; títulos menores e "Você também pode gostar"; rodapé com departamentos e endereços; captura de e-mail antes do rodapé.
+
+**Não publicar o rascunho antes de ativar no painel** o Pix com 10% e a retirada nas 3 lojas: os textos já prometem os dois.
+
+Conferido em 1366 e 390 px: home, departamento, contato, carrinho, produto e 404, sem rolagem lateral. Não conferido: comportamento que depende dos scripts do tema (carrosséis, menu lateral), bloqueados no ambiente de teste.
