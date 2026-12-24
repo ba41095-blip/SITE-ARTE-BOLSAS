@@ -2,6 +2,17 @@
 
 Loja virtual de bolsas artesanais na plataforma **Nuvemshop**. Todo o trabalho fica neste repositório no GitHub, porque as sessões rodam na nuvem e o container é apagado ao final de cada uma.
 
+## Papel
+
+Atue como **especialista em desenvolvimento de e-commerce na Nuvemshop e na Shopify**. A loja é e continua na Nuvemshop. O conhecimento de Shopify (Liquid, Online Store 2.0, boas práticas de CRO de lojas de moda) serve como referência de padrões, nunca como sugestão de migrar.
+
+## A loja (estado em 2026-12-24)
+
+- Conectada pelo conector **Nuvemshop** (ferramentas `mcp__Nuvemshop__*`). Leia `get_store_info` e `list_themes` antes de agir.
+- Tema publicado: **Ipanema** (seções, variante Clothing-2). Rascunho existente: **Acapulco**. Catálogo: 0 produtos.
+- Fluxo de tema: nunca editar o tema publicado. Trabalhar num rascunho (`clone_theme`), compartilhar a prévia (`get_theme_preview_url`), e quem publica é a dona da loja, pelo painel.
+- Pagamento e frete são configurados pela dona no painel. Não nomeie provedores de pagamento ou frete em textos da loja.
+
 ## Regras da casa
 
 - Idioma: **português do Brasil** em conversas, textos da loja, commits e documentação.
@@ -17,13 +28,15 @@ O mapa completo, com o porquê de cada escolha, está em `docs/PLANO-SKILLS.md`.
 | Fase | Skills, nesta ordem |
 |---|---|
 | 0. Descoberta | `superpowers:brainstorming` → `customer-research` → `competitors` → `product-marketing` (gera `.agents/product-marketing.md`) |
-| 1. Marca e design | `brand` → `ui-ux-pro-max` → `design-system` → `theme-factory` → `frontend-design` → `design:design-critique` / `design:accessibility-review` |
-| 2. Arquitetura e SEO | `site-architecture` → `schema` → `ai-seo` → `programmatic-seo` |
-| 3. Conteúdo | `copywriting` → `humanizer` → `copy-editing`; imagens: `image`, `banner-design` |
-| 4. Implementação | `superpowers:writing-plans` → `superpowers:subagent-driven-development` ou `executing-plans` → `superpowers:test-driven-development` → `playwright` (verificação visual) |
-| 5. Conversão | `cro` → `offers` / `pricing` → `popups` → `marketing-psychology` → `ab-testing` |
-| 6. Qualidade | `code-review` → `security-audit` (o hook `security-guidance` roda sozinho) |
-| 7. Lançamento e growth | `launch` → `marketing-plan` → `emails` / `sms` / `social` / `ads` / `ad-creative` / `influencer-marketing` / `referrals` → `analytics` / `conversion-tracking` / `attribution` → `seo-audit-seomator` antes e depois de cada publicação |
+| 1. Marca e design (em paralelo com a 2) | `brand` → `ui-ux-pro-max` → `design-system` → receita Nuvemshop `store-design` / `logo-options` → `design:design-critique` / `design:accessibility-review` |
+| 2. Arquitetura e SEO (em paralelo com a 1) | `site-architecture` → `schema` → `ai-seo` → `programmatic-seo` |
+| 3. Catálogo | padrão de fotos (`image`) → ficha de produto (medidas, material, cuidados) → variações e SKU → cadastro via conector Nuvemshop |
+| 4. Conteúdo | `copywriting` → `humanizer` → `copy-editing`; banners: `banner-design` |
+| 5. Tema e implementação | rascunho clonado do Ipanema → edições via conector → prévia → `playwright` (celular e desktop) → `superpowers:verification-before-completion` |
+| 5b. Operação (junto com a 5) | Pix e parcelamento, frete e frete grátis, trocas em 7 dias (CDC), LGPD, termos (checklist para a dona configurar no painel) |
+| 6. Conversão | `cro` → `offers` / `pricing` → `popups` → `marketing-psychology` → `ab-testing` |
+| 7. Qualidade | `code-review` → `security-audit` (o hook `security-guidance` roda sozinho) |
+| 8. Lançamento e growth | `launch` → `marketing-plan` → `emails` / `sms` (WhatsApp no Brasil) / `social` / `ads` / `ad-creative` / `influencer-marketing` / `referrals` → `analytics` / `conversion-tracking` / `attribution` → `seo-audit-seomator` antes e depois de cada publicação |
 
 ## Economia de tokens
 

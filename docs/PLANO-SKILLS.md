@@ -143,3 +143,18 @@ O hook `security-guidance` alerta automaticamente a cada edição. `code-review`
 
 - **Rede**: o ambiente da nuvem bloqueia `mcp.context7.com`, `context7.com` e a documentação da Nuvemshop (`tiendanube.github.io`). Sem essa liberação o context7 não funciona.
 - **Persistência dos binários**: `rtk` e `seomator` foram instalados neste container. Para que existam em toda sessão nova, falta um *setup script* no ambiente.
+
+## 7. Revisão 1 (2026-12-24): ajustes após a revisão crítica
+
+Estes ajustes valem por cima das seções 3 e 4. O resumo atualizado das fases está no `CLAUDE.md`.
+
+1. **Modelo de construção definido.** A loja já existe na Nuvemshop, com o tema **Ipanema** publicado. É um tema por seções, e o conector Nuvemshop consegue lê-lo e editá-lo. Por isso não vamos programar um tema do zero. O trabalho é feito num **rascunho clonado do Ipanema**, editado pelo conector e mostrado em prévia. Quem publica é a dona da loja, pelo painel. O rascunho Acapulco também existe e serve como alternativa de comparação.
+2. **Nova fase 3: Catálogo.** Padrão de fotos (fundo, ângulos, bolsa em uso, referência de tamanho), ficha técnica (medidas, material, alças, forro, cuidados), variações de cor e SKU. O cadastro é feito pelo conector (`create_product` ou importação por CSV).
+3. **Nova fase 5b: Operação.** Checklist para a dona configurar no painel: Pix e parcelamento, frete e frete grátis, embalagem, política de trocas de 7 dias (CDC), LGPD e termos. As receitas do conector proíbem citar provedores de pagamento ou frete nos textos da loja. Por isso o plugin `mercadopago` **não** será instalado.
+4. **Fases 1 e 2 em paralelo.** A pesquisa de concorrentes da Fase 0 alimenta tanto a marca quanto a estrutura de categorias.
+5. **Filtro Brasil e varejo nas skills de marketing:**
+   - `sms` vira o canal **WhatsApp**. As regras TCPA e A2P da skill são americanas e não se aplicam.
+   - `offers` e `marketing-ideas` foram escritas para cursos e SaaS. Aproveitar só o que serve a varejo: kits, brindes, frete grátis acima de um valor, edição limitada real.
+   - `humanizer` é calibrado para inglês. Usar como filtro de estilo e fechar sempre com `copy-editing`.
+6. **Receitas do conector Nuvemshop** entram no fluxo: `store-setup` (dados da marca), `store-design` (cores, fontes, cabeçalho, rodapé, home) e `logo-options` (logo).
+7. **Papel do Claude:** especialista em e-commerce Nuvemshop e Shopify. A Shopify serve só como referência de padrões. A loja fica na Nuvemshop.
