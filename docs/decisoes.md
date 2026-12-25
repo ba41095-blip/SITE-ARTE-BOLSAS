@@ -2,6 +2,13 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-25: Letreiro original em preto no tema antigo
+
+- **Pedido:** usar no rascunho antigo (`15181268`) a mesma tipografia do logo da Arte Bolsas.
+- **Feito:** letreiro original em preto, sem o fundo laranja, para combinar com a faixa preta do tema. Arquivos: `assets/marca/logo-preto.svg` e `logo-preto.png` (fundo transparente).
+- Aplicado por CSS do tema: some sozinho quando um logo for enviado no painel. O logo do painel vale para todos os temas.
+- Captura em `docs/referencias/rascunho/tema-antigo-letreiro-preto.png`.
+
 ## 2026-12-25: Dois rascunhos do site
 
 - **Pedido:** manter 2 rascunhos, o padrão antigo e o atual, e continuar no atual.
