@@ -2,6 +2,15 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-25: Produtos reais nos banners e anúncios
+
+- **Troca das fotos de IA por produtos da loja** nos banners de bolsas e malas, nos 2 banners verticais e em 4 dos 6 criativos (bolsas, transversal, dia a dia, viagem).
+- **Origem:** capas de posts do @artebolsasoficial, baixadas pela conta de anúncios da loja. Originais em `assets/fotos-produtos/instagram/`, recortes sem fundo em `assets/fotos-produtos/recortes/`.
+- **O que foi editado:** fundo, texto e selo dos posts removidos. A parte de cima da alça da mochila caramelo estava coberta por uma faixa de texto e foi redesenhada. A mala azul está incompleta no original (um selo cobria a roda), por isso aparece sempre atrás da rosa.
+- **Continuam com foto de IA:** o banner e o criativo da cliente com a sacola e o criativo de presentes. Também os 8 produtos de demonstração e as fotos de departamento.
+- Malas, frasqueiras e mochilas confirmadas no mix pelos posts de novembro de 2026. Confirmar estoque antes de anunciar.
+- Pix, retirada na loja e logo do painel não podem ser ativados pelo conector: ficam com a dona da loja.
+
 ## 2026-12-25: Letreiro original no logo, banners e criativos laranja
 
 - **Logo oficial: o letreiro original**, com o degradê amarelo, laranja e vermelho e as letras de sempre, em 300 x 90. Substitui a opção A. As letras foram vetorizadas a partir do arquivo original, sem trocar a fonte; as cores do degradê foram medidas nele. Arquivos: `assets/marca/logo-oficial.svg` e `.png`. O símbolo "AB" fica no ícone (`icone-oficial`). Versões descartadas em `assets/marca/tentativas/`.
