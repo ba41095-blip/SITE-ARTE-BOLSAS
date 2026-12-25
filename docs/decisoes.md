@@ -6,8 +6,8 @@ Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decis
 
 - **Pedido:** manter 2 rascunhos, o padrão antigo e o atual, e continuar no atual.
 - **Atual:** "Arte Bolsas: layout Lumiá (rascunho)" (`15176930`), com os produtos reais nos banners.
-- **Padrão antigo:** o Ipanema original, hoje publicado (`15175819`): faixa do topo preta com texto branco e "ARTE BOLSAS" em preto. Captura em `docs/referencias/rascunho/tema-antigo-logo-preto.png`.
-- **Pendente:** ainda não existe rascunho do antigo. A cópia foi recusada porque a loja está no limite de temas. Falta decidir o destino de "Site arte bolsas padrao" (`15181268`), que é a versão laranja com a modelo.
+- **Padrão antigo:** "Site arte bolsas padrao" (`15181268`), igual ao Ipanema original publicado (`15175819`): faixa do topo preta com texto branco e "ARTE BOLSAS" em preto. Captura em `docs/referencias/rascunho/tema-antigo-logo-preto.png`.
+- **Como foi feito:** a loja está no limite de temas, então o conteúdo desse rascunho foi substituído, com autorização. A versão laranja com a modelo, que estava nele, ficou guardada em `temas/laranja-com-modelo/`.
 - Produtos, categorias, preços, Pix e frete são da loja, não do tema: qualquer mudança neles aparece em todos.
 
 ## 2026-12-25: Produtos reais nos banners e anúncios
