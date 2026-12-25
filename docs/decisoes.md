@@ -2,6 +2,18 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-25: Foco no segundo site (preto e branco)
+
+- **Decisão:** o trabalho continua no rascunho "Site arte bolsas padrao" (`15181268`). O laranja (`15176930`) fica parado.
+- **Página inicial:** menu e seção de departamentos, destaques, banners, faixa de vantagens, sobre as 3 lojas, perguntas frequentes e cadastro de e-mail. Rodapé preto com letreiro branco, departamentos e endereços.
+- **Produto e contato:** saíram os textos de exemplo; o contato ganhou os 3 endereços.
+- **Cores:** preto, branco e cinza; vermelho só em desconto.
+- **Fotos dos departamentos:** bolsas, mochilas e malas são produtos reais. Carteiras, acessórios e beleza são ilustrativas, até chegarem as fotos reais.
+- **Seção sobre a loja:** usa o letreiro em painel preto, no lugar da foto de loja gerada por IA do rascunho laranja. Trocar pela foto real da fachada.
+- **WhatsApp:** nenhum texto promete atendimento por WhatsApp até a dona informar o número.
+- O menu de departamentos é feito por CSS; apagar o trecho depois de montar o menu no painel.
+- Captura em `docs/referencias/rascunho/segundo-site-completo.png`.
+
 ## 2026-12-25: Banners e textos no tema antigo
 
 - **Pedido:** preencher os banners do rascunho antigo (`15181268`).
