@@ -2,6 +2,14 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-25: Banners e textos no tema antigo
+
+- **Pedido:** preencher os banners do rascunho antigo (`15181268`).
+- **Feito:** 2 banners do topo (bolsas e malas) e 2 do meio da página (mochila e transversal), com os produtos reais em fundo cinza-claro e texto preto, para combinar com o tema. Arquivos em `assets/banners/tema-antigo/`. Os textos seguem os do rascunho atual.
+- Também trocados os textos de exemplo da faixa preta e do rodapé, incluindo o "há 3 gerações", que não era verdade.
+- **Antes de publicar:** a faixa promete 10% no Pix e retirada grátis nas 3 lojas. As duas coisas precisam estar ativas no painel.
+- Captura em `docs/referencias/rascunho/tema-antigo-banners.png`.
+
 ## 2026-12-25: Letreiro original em preto no tema antigo
 
 - **Pedido:** usar no rascunho antigo (`15181268`) a mesma tipografia do logo da Arte Bolsas.
