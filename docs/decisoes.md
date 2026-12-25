@@ -2,11 +2,22 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-25: Letreiro original no logo, banners e criativos laranja
+
+- **Logo oficial: o letreiro original**, com o degradê amarelo, laranja e vermelho e as letras de sempre, em 300 x 90. Substitui a opção A. As letras foram vetorizadas a partir do arquivo original, sem trocar a fonte; as cores do degradê foram medidas nele. Arquivos: `assets/marca/logo-oficial.svg` e `.png`. O símbolo "AB" fica no ícone (`icone-oficial`). Versões descartadas em `assets/marca/tentativas/`.
+- **Direção visual:** o fundo do site continua claro; o degradê da marca entra no logo, nos banners e nos anúncios. Texto branco sempre sobre a parte vermelha, por leitura.
+- **Banners da home** (`assets/banners/site/`): 3 no topo, com arte separada para celular, e 2 verticais. O texto é editável no tema, não está dentro da imagem.
+- **Criativos** (`assets/criativos/`): 6 temas, cada um em feed (1080x1350) e stories (1080x1920).
+- **Fotos** (`assets/fotos-campanha/`): 8 fotos geradas por IA. As bolsas são ilustrativas, não são do estoque: trocar por fotos dos produtos reais antes de anunciar um produto específico.
+- Descartadas as fotos em que a bolsa lembrava modelos de grife (risco de marca e de reprovação do anúncio).
+- Crédito de imagem: ElevenLabs esgotado; as fotos saíram do Higgsfield, que ficou com cerca de 1 crédito.
+- Rascunho 15176930.
+
 ## 2026-12-24: Logo horizontal 300x90
 
 - A dona pediu logo não redondo, na proporção 300 x 90. Substitui o círculo nos usos do site.
 - O símbolo "AB" foi redesenhado em vetor sobre o original, com a mesma forma. Saíram o círculo, o degradê, os contornos e a sombra, que somem ou borram em tamanho pequeno.
-- 3 opções em `assets/marca/logo-horizontal/` (SVG e PNG 1200x360, transparente): A elegante, B colorida, C placa vermelha. **Escolhida: A**, já aplicada no rascunho. Arquivos finais: `assets/marca/logo-oficial.svg` e `.png`; só o símbolo, para o ícone da aba e redes: `assets/marca/icone-oficial.svg` e `.png`.
+- 3 opções em `assets/marca/tentativas/logo-horizontal-simbolo/` (SVG e PNG 1200x360, transparente): A elegante, B colorida, C placa vermelha. A opção A chegou a ser escolhida e depois foi **substituída pelo letreiro original** (ver acima).
 - Cores: azul #0000FF, vermelho #E01005, grafite #1E1E24, amarelo #FFD400 (só na C). Letras: Poppins (A e C) e Outfit (B), já convertidas em curvas.
 - Tamanhos no site: 300x90 no computador, 200x60 no tablet, 173x52 no celular.
 - Na biblioteca de mídia: `@media-lib:1fdd6fc4-390f-4e08-ba69-8c58b8d3c964` (opção A). Rascunho 15176930, revisão `535094da971ad88ad8f50319428adf57`.
