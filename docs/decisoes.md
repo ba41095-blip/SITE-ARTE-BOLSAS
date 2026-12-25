@@ -6,7 +6,7 @@ Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decis
 
 - **Pedido:** preencher os banners do rascunho antigo (`15181268`).
 - **Feito:** 2 banners do topo (bolsas e malas) e 2 do meio da página (mochila e transversal), com os produtos reais em fundo cinza-claro e texto preto, para combinar com o tema. Arquivos em `assets/banners/tema-antigo/`. Os textos seguem os do rascunho atual.
-- Também trocados os textos de exemplo da faixa preta e do rodapé, incluindo o "há 3 gerações", que não era verdade.
+- Também trocados os textos de exemplo da faixa preta e do rodapé, incluindo o "há 3 gerações", que era texto de exemplo do tema, sem confirmação no dossiê.
 - **Antes de publicar:** a faixa promete 10% no Pix e retirada grátis nas 3 lojas. As duas coisas precisam estar ativas no painel.
 - Captura em `docs/referencias/rascunho/tema-antigo-banners.png`.
 
