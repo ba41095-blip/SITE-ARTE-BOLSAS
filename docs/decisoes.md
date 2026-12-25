@@ -2,6 +2,13 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-25: Dois rascunhos do site
+
+- **Atual, onde o trabalho continua:** "Arte Bolsas: layout Lumiá (rascunho)" (`15176930`), com os produtos reais nos banners.
+- **Padrão antigo, guardado sem edições:** "Site arte bolsas padrao" (`15181268`), cópia que já estava no painel, igual ao site antes da entrada dos produtos reais (banners com modelo e fotos de IA).
+- Produtos, categorias, preços, Pix e frete são da loja, não do tema: qualquer mudança neles aparece nos dois.
+- Comparação em `docs/referencias/rascunho/dois-rascunhos.png`.
+
 ## 2026-12-25: Produtos reais nos banners e anúncios
 
 - **Troca das fotos de IA por produtos da loja** nos banners de bolsas e malas, nos 2 banners verticais e em 4 dos 6 criativos (bolsas, transversal, dia a dia, viagem).
