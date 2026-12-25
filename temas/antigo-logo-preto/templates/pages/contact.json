@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "heading": {
+      "type": "page-header"
+    },
+    "contact": {
+      "type": "main-contact",
+      "settings": {},
+      "blocks": {
+        "contact_info": {
+          "type": "contact-info",
+          "settings": {}
+        },
+        "contact_form": {
+          "type": "contact-form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "contact_info",
+        "contact_form"
+      ]
+    }
+  },
+  "order": [
+    "heading",
+    "contact"
+  ]
+}

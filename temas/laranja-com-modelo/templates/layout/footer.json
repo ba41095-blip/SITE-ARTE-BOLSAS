@@ -1,0 +1,174 @@
+{
+  "name": "t:names.footer",
+  "order": [
+    "newsletter",
+    "footer"
+  ],
+  "sections": {
+    "footer": {
+      "block_order": [
+        "row_main",
+        "row_legal"
+      ],
+      "blocks": {
+        "row_legal": {
+          "block_order": [
+            "shipping_payments",
+            "copyright"
+          ],
+          "blocks": {
+            "copyright": {
+              "settings": [],
+              "type": "footer-copyright"
+            },
+            "shipping_payments": {
+              "settings": {
+                "show_payments": true,
+                "show_shipping": false
+              },
+              "type": "footer-shipping-payments"
+            }
+          },
+          "settings": {
+            "direction": "row",
+            "gap": 48,
+            "gap_mobile": 24,
+            "use_different_mobile_gap": true
+          },
+          "type": "footer-legal-row"
+        },
+        "row_main": {
+          "block_order": [
+            "institutional",
+            "departamentos",
+            "lojas",
+            "menu_1"
+          ],
+          "blocks": {
+            "institutional": {
+              "settings": {
+                "description": "Bolsas, acessórios e beleza com preço justo. 3 lojas no Centro de Itaberaba (BA).",
+                "logo_height": 56,
+                "show_contact": true
+              },
+              "type": "footer-institutional"
+            },
+            "menu_1": {
+              "settings": {
+                "menu": "navigation",
+                "title": "Navegue"
+              },
+              "type": "footer-menu"
+            },
+            "departamentos": {
+              "block_order": [
+                "titulo",
+                "links"
+              ],
+              "blocks": {
+                "links": {
+                  "settings": {
+                    "size": "paragraph",
+                    "text": "<p><a href=\"/bolsas/\">Bolsas</a></p><p><a href=\"/mochilas/\">Mochilas</a></p><p><a href=\"/malas-de-viagem/\">Malas de viagem</a></p><p><a href=\"/carteiras/\">Carteiras</a></p><p><a href=\"/acessorios/\">Acessórios</a></p><p><a href=\"/beleza/\">Beleza</a></p>"
+                  },
+                  "type": "text"
+                },
+                "titulo": {
+                  "settings": {
+                    "size": "paragraph",
+                    "text": "<p><strong>Departamentos</strong></p>"
+                  },
+                  "type": "text"
+                }
+              },
+              "settings": {
+                "direction": "column",
+                "gap": 16
+              },
+              "type": "group"
+            },
+            "lojas": {
+              "block_order": [
+                "titulo",
+                "enderecos"
+              ],
+              "blocks": {
+                "enderecos": {
+                  "settings": {
+                    "size": "paragraph",
+                    "text": "<p>Rua Ramiro Pimentel, 157</p><p>Rua Flávio Silvany, 93</p><p>Av. Getúlio Vargas, 335</p><p>Centro, Itaberaba (BA)</p>"
+                  },
+                  "type": "text"
+                },
+                "titulo": {
+                  "settings": {
+                    "size": "paragraph",
+                    "text": "<p><strong>Nossas lojas</strong></p>"
+                  },
+                  "type": "text"
+                }
+              },
+              "settings": {
+                "direction": "column",
+                "gap": 16
+              },
+              "type": "group"
+            }
+          },
+          "settings": {
+            "direction": "row",
+            "gap": 48,
+            "gap_mobile": 24,
+            "use_different_mobile_gap": true
+          },
+          "type": "footer-row"
+        }
+      },
+      "settings": {
+        "background_color": "#F5F5F5",
+        "horizontal_padding": 40,
+        "menus_toggle": true,
+        "section_width": "full",
+        "text_color": "#2B2B2B",
+        "vertical_padding": 64
+      },
+      "type": "footer"
+    },
+    "newsletter": {
+      "block_order": [
+        "heading",
+        "text",
+        "form"
+      ],
+      "blocks": {
+        "form": {
+          "type": "newsletter-form"
+        },
+        "heading": {
+          "settings": {
+            "size": "h4",
+            "title": "Receba as novidades da Arte Bolsas"
+          },
+          "type": "heading"
+        },
+        "text": {
+          "settings": {
+            "text": "Lançamentos e promoções no seu e-mail."
+          },
+          "type": "text"
+        }
+      },
+      "settings": {
+        "background_color": "#FAF7F2",
+        "horizontal_gap": 16,
+        "image_position": "background",
+        "section_width": "full",
+        "text_alignment": "center",
+        "text_color": "#2B2B2B",
+        "vertical_padding": 56
+      },
+      "type": "newsletter"
+    }
+  },
+  "type": "footer"
+}

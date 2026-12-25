@@ -1,0 +1,57 @@
+{
+  "sections": {
+    "heading": {
+      "type": "page-header"
+    },
+    "contact": {
+      "type": "main-contact",
+      "settings": [],
+      "blocks": {
+        "contact_info": {
+          "type": "contact-info",
+          "settings": []
+        },
+        "contact_form": {
+          "type": "contact-form",
+          "settings": []
+        }
+      },
+      "block_order": [
+        "contact_info",
+        "contact_form"
+      ]
+    },
+    "lojas": {
+      "block_order": [
+        "heading",
+        "text"
+      ],
+      "blocks": {
+        "heading": {
+          "settings": {
+            "size": "h4",
+            "title": "Nossas lojas em Itaberaba (BA)"
+          },
+          "type": "heading"
+        },
+        "text": {
+          "settings": {
+            "text": "<p>Rua Ramiro Pimentel, 157, Centro<br>Rua Flávio Silvany, 93, Centro<br>Av. Getúlio Vargas, 335, Centro</p><p>Retire sua compra do site em qualquer uma delas, sem pagar frete.</p>"
+          },
+          "type": "text"
+        }
+      },
+      "settings": {
+        "alignment": "center",
+        "gap": 12,
+        "vertical_padding": 32
+      },
+      "type": "rich-text"
+    }
+  },
+  "order": [
+    "heading",
+    "lojas",
+    "contact"
+  ]
+}

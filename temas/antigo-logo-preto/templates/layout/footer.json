@@ -1,0 +1,112 @@
+{
+  "type": "footer",
+  "name": "t:names.footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "settings": {
+        "background_color": "#FFFFFF",
+        "text_color": "#000000",
+        "vertical_padding": 108,
+        "menus_toggle": true,
+        "section_width": "full",
+        "horizontal_padding": 40
+      },
+      "blocks": {
+        "row_main": {
+          "type": "footer-row",
+          "settings": {
+            "direction": "row",
+            "gap": 48,
+            "use_different_mobile_gap": true,
+            "gap_mobile": 24
+          },
+          "blocks": {
+            "menu_1": {
+              "type": "footer-menu",
+              "settings": {
+                "title": "t:defaults.footer.menu_1_title",
+                "menu": "navigation"
+              }
+            },
+            "menu_2": {
+              "type": "footer-menu",
+              "settings": {
+                "title": "t:defaults.footer.menu_2_title",
+                "menu": "navigation"
+              }
+            },
+            "menu_3": {
+              "type": "footer-menu",
+              "settings": {
+                "title": "t:defaults.footer.menu_3_title",
+                "menu": "navigation"
+              }
+            },
+            "institutional": {
+              "type": "footer-institutional",
+              "settings": {
+                "description": "t:defaults.footer.description",
+                "logo_height": 40,
+                "show_contact": false
+              }
+            }
+          },
+          "block_order": [
+            "institutional",
+            "menu_1",
+            "menu_2",
+            "menu_3"
+          ]
+        },
+        "row_languages": {
+          "type": "footer-row",
+          "settings": {},
+          "blocks": {
+            "languages": {
+              "type": "footer-languages",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "languages"
+          ]
+        },
+        "row_legal": {
+          "type": "footer-legal-row",
+          "settings": {
+            "direction": "row",
+            "gap": 48,
+            "use_different_mobile_gap": true,
+            "gap_mobile": 24
+          },
+          "blocks": {
+            "shipping_payments": {
+              "type": "footer-shipping-payments",
+              "settings": {
+                "show_payments": true,
+                "show_shipping": true
+              }
+            },
+            "copyright": {
+              "type": "footer-copyright",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "shipping_payments",
+            "copyright"
+          ]
+        }
+      },
+      "block_order": [
+        "row_main",
+        "row_languages",
+        "row_legal"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

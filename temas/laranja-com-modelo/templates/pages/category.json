@@ -1,0 +1,110 @@
+{
+  "sections": {
+    "category_hero": {
+      "type": "category-hero",
+      "settings": {
+        "show_category_image": true,
+        "section_width": "full",
+        "vertical_padding": 0,
+        "horizontal_padding": 0
+      }
+    },
+    "heading": {
+      "type": "page-header",
+      "settings": {
+        "section_width": "page",
+        "vertical_padding": 32,
+        "horizontal_padding": 32
+      }
+    },
+    "product_list": {
+      "type": "main-products-grid",
+      "settings": {
+        "columns": "4",
+        "columns_mobile": "2",
+        "pagination": "infinite",
+        "section_width": "page",
+        "vertical_padding": 0,
+        "horizontal_padding": 32
+      }
+    },
+    "confianca": {
+      "block_order": [
+        "grupo"
+      ],
+      "blocks": {
+        "grupo": {
+          "block_order": [
+            "lojas",
+            "pix",
+            "troca",
+            "whatsapp"
+          ],
+          "blocks": {
+            "lojas": {
+              "settings": {
+                "description": "Retire sua compra sem pagar frete",
+                "icon": "store",
+                "icon_source": "design",
+                "title": "3 lojas em Itaberaba"
+              },
+              "type": "icon-text-item"
+            },
+            "pix": {
+              "settings": {
+                "description": "Escolha Pix na finalização da compra",
+                "icon": "cash",
+                "icon_source": "design",
+                "title": "10% de desconto no Pix"
+              },
+              "type": "icon-text-item"
+            },
+            "troca": {
+              "settings": {
+                "description": "Troque em qualquer uma das lojas físicas",
+                "icon": "returns",
+                "icon_source": "design",
+                "title": "Troca na loja"
+              },
+              "type": "icon-text-item"
+            },
+            "whatsapp": {
+              "settings": {
+                "description": "Tire suas dúvidas pelo WhatsApp",
+                "icon": "whatsapp",
+                "icon_source": "design",
+                "title": "Fale com a gente"
+              },
+              "type": "icon-text-item"
+            }
+          },
+          "settings": {
+            "alignment": "left",
+            "description_size": "paragraph_small",
+            "gap": 16,
+            "icon_position": "horizontal",
+            "icon_size": 36,
+            "mobile_format": "carousel",
+            "title_size": "paragraph"
+          },
+          "type": "icon-text-group"
+        }
+      },
+      "settings": {
+        "alignment": "center",
+        "background_color": "#F5F5F5",
+        "gap": 24,
+        "icon_color": "#0000FF",
+        "section_width": "full",
+        "vertical_padding": 24
+      },
+      "type": "icon-text"
+    }
+  },
+  "order": [
+    "category_hero",
+    "heading",
+    "product_list",
+    "confianca"
+  ]
+}

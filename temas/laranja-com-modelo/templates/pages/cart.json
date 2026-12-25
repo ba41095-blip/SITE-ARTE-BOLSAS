@@ -1,0 +1,120 @@
+{
+  "sections": {
+    "heading": {
+      "type": "page-header"
+    },
+    "cart_form": {
+      "type": "main-cart",
+      "settings": []
+    },
+    "confianca": {
+      "block_order": [
+        "grupo"
+      ],
+      "blocks": {
+        "grupo": {
+          "block_order": [
+            "lojas",
+            "pix",
+            "troca",
+            "whatsapp"
+          ],
+          "blocks": {
+            "lojas": {
+              "settings": {
+                "description": "Retire sua compra sem pagar frete",
+                "icon": "store",
+                "icon_source": "design",
+                "title": "3 lojas em Itaberaba"
+              },
+              "type": "icon-text-item"
+            },
+            "pix": {
+              "settings": {
+                "description": "Escolha Pix na finalização da compra",
+                "icon": "cash",
+                "icon_source": "design",
+                "title": "10% de desconto no Pix"
+              },
+              "type": "icon-text-item"
+            },
+            "troca": {
+              "settings": {
+                "description": "Troque em qualquer uma das lojas físicas",
+                "icon": "returns",
+                "icon_source": "design",
+                "title": "Troca na loja"
+              },
+              "type": "icon-text-item"
+            },
+            "whatsapp": {
+              "settings": {
+                "description": "Tire suas dúvidas pelo WhatsApp",
+                "icon": "whatsapp",
+                "icon_source": "design",
+                "title": "Fale com a gente"
+              },
+              "type": "icon-text-item"
+            }
+          },
+          "settings": {
+            "alignment": "left",
+            "description_size": "paragraph_small",
+            "gap": 16,
+            "icon_position": "horizontal",
+            "icon_size": 36,
+            "mobile_format": "carousel",
+            "title_size": "paragraph"
+          },
+          "type": "icon-text-group"
+        }
+      },
+      "settings": {
+        "alignment": "center",
+        "background_color": "#F5F5F5",
+        "gap": 24,
+        "icon_color": "#0000FF",
+        "section_width": "full",
+        "vertical_padding": 24
+      },
+      "type": "icon-text"
+    },
+    "sugestoes": {
+      "block_order": [
+        "heading",
+        "products"
+      ],
+      "blocks": {
+        "heading": {
+          "settings": {
+            "size": "h3",
+            "title": "Leve junto"
+          },
+          "type": "heading"
+        },
+        "products": {
+          "settings": {
+            "columns": "4",
+            "columns_mobile": "2",
+            "format": "slider",
+            "max_products": 8
+          },
+          "type": "products"
+        }
+      },
+      "settings": {
+        "alignment": "center",
+        "gap": 20,
+        "section_width": "page",
+        "vertical_padding": 48
+      },
+      "type": "product-list"
+    }
+  },
+  "order": [
+    "heading",
+    "cart_form",
+    "confianca",
+    "sugestoes"
+  ]
+}

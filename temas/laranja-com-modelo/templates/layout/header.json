@@ -1,0 +1,115 @@
+{
+  "name": "t:names.header",
+  "order": [
+    "navigation_bar",
+    "header"
+  ],
+  "sections": {
+    "header": {
+      "block_order": [
+        "logo",
+        "utilities",
+        "navigation"
+      ],
+      "blocks": {
+        "logo": {
+          "settings": {
+            "height": 90,
+            "use_different_mobile_height": true,
+            "height_mobile": 52
+          },
+          "type": "header-logo"
+        },
+        "navigation": {
+          "settings": {
+            "nav_alignment_desktop": "center",
+            "nav_divider_color": "#EEEEEE",
+            "nav_uppercase": false,
+            "show_categories_link": false,
+            "show_mobile_categories": true,
+            "show_secondary_menu": false,
+            "vertical_padding": 12
+          },
+          "type": "header-navigation"
+        },
+        "utilities": {
+          "settings": {
+            "cart_icon": "bag",
+            "format": "icons_text",
+            "icon_foreground_color": "#0000FF",
+            "search_type": "expanded",
+            "search_type_mobile": "expanded",
+            "show_languages_header": false,
+            "use_different_mobile_search": true
+          },
+          "type": "header-utilities"
+        }
+      },
+      "settings": {
+        "background_color": "#FFFFFF",
+        "horizontal_padding": 40,
+        "horizontal_padding_mobile": 16,
+        "logo_position_desktop": "left",
+        "nav_position_desktop": "below_logo",
+        "section_width": "full",
+        "text_color": "#2B2B2B",
+        "use_different_mobile_padding": true,
+        "vertical_padding": 12,
+        "vertical_padding_mobile": 12
+      },
+      "type": "header"
+    },
+    "navigation_bar": {
+      "block_order": [
+        "nav_icon_text"
+      ],
+      "blocks": {
+        "nav_icon_text": {
+          "block_order": [
+            "item_1",
+            "item_2",
+            "item_3"
+          ],
+          "blocks": {
+            "item_1": {
+              "settings": {
+                "description": "Retire grátis em uma das 3 lojas",
+                "icon": "store",
+                "icon_source": "design"
+              },
+              "type": "nav-icon-text-item"
+            },
+            "item_2": {
+              "settings": {
+                "description": "10% de desconto no Pix",
+                "icon": "cash",
+                "icon_source": "design"
+              },
+              "type": "nav-icon-text-item"
+            },
+            "item_3": {
+              "settings": {
+                "description": "Atendimento pelo WhatsApp",
+                "icon": "whatsapp",
+                "icon_source": "design"
+              },
+              "type": "nav-icon-text-item"
+            }
+          },
+          "settings": {
+            "alignment": "center",
+            "gap": 24
+          },
+          "type": "nav-icon-text-group"
+        }
+      },
+      "settings": {
+        "background_color": "#E01005",
+        "horizontal_padding": 32,
+        "section_width": "full"
+      },
+      "type": "navigation-bar"
+    }
+  },
+  "type": "header"
+}
