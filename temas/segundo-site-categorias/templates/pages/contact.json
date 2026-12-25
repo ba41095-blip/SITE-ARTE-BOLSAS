@@ -1,0 +1,58 @@
+{
+ "order": [
+  "heading",
+  "contact",
+  "lojas"
+ ],
+ "sections": {
+  "contact": {
+   "block_order": [
+    "contact_info",
+    "contact_form"
+   ],
+   "blocks": {
+    "contact_form": {
+     "settings": [],
+     "type": "contact-form"
+    },
+    "contact_info": {
+     "settings": [],
+     "type": "contact-info"
+    }
+   },
+   "settings": [],
+   "type": "main-contact"
+  },
+  "heading": {
+   "type": "page-header"
+  },
+  "lojas": {
+   "block_order": [
+    "heading",
+    "text"
+   ],
+   "blocks": {
+    "heading": {
+     "settings": {
+      "size": "h4",
+      "title": "Nossas lojas em Itaberaba"
+     },
+     "type": "heading"
+    },
+    "text": {
+     "settings": {
+      "size": "paragraph",
+      "text": "<p>Rua Ramiro Pimentel, 157, Centro</p><p>Rua Flávio Silvany, 93, Centro</p><p>Av. Getúlio Vargas, 335, Centro</p>"
+     },
+     "type": "text"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 8,
+    "vertical_padding": 32
+   },
+   "type": "rich-text"
+  }
+ }
+}

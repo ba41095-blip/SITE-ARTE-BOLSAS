@@ -1,0 +1,1755 @@
+{
+ "order": [
+  "slideshow",
+  "confianca",
+  "departamentos_titulo",
+  "departamentos",
+  "featured_products_1",
+  "banners_grid_3_vertical",
+  "prat_masculinas",
+  "prat_viagem",
+  "faixa_escolares",
+  "prat_escolares",
+  "prat_mochilas",
+  "faixa_malas",
+  "prat_malas",
+  "faixa_joias",
+  "prat_joias",
+  "prat_carteiras",
+  "dupla_acessorios",
+  "prat_acessorios",
+  "prat_beleza",
+  "sobre",
+  "faq"
+ ],
+ "sections": {
+  "banners_grid_3_vertical": {
+   "block_order": [
+    "b_masculinas",
+    "b_viagem"
+   ],
+   "blocks": {
+    "b_masculinas": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "custom_background_color": "#FFFFFF",
+        "custom_text_color": "#000000",
+        "label": "Ver bolsas masculinas",
+        "link": "/bolsas/bolsas-masculinas/",
+        "size": "medium",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Mãos livres no fim de semana"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph",
+        "text": "Transversais masculinas com alça regulável"
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "bottom",
+      "gap": 8,
+      "horizontal_padding": 32,
+      "image": "@media-lib:549a1096-dcb9-4541-a9c1-0d1b443b1ff6",
+      "link": "/bolsas/bolsas-masculinas/",
+      "show_overlay": false,
+      "text_color": "#FFFFFF",
+      "text_outside": false,
+      "vertical_padding": 32
+     },
+     "type": "banner"
+    },
+    "b_viagem": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "custom_background_color": "#FFFFFF",
+        "custom_text_color": "#000000",
+        "label": "Ver bolsas de viagem",
+        "link": "/bolsas/bolsas-de-viagem/",
+        "size": "medium",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Viagem curta, uma bolsa só"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph",
+        "text": "Bolsas de viagem com alça de ombro"
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "bottom",
+      "gap": 8,
+      "horizontal_padding": 32,
+      "image": "@media-lib:07d180fc-aad0-40a9-a8a6-7af6fac9e8e0",
+      "link": "/bolsas/bolsas-de-viagem/",
+      "show_overlay": false,
+      "text_color": "#FFFFFF",
+      "text_outside": false,
+      "vertical_padding": 32
+     },
+     "type": "banner"
+    }
+   },
+   "settings": {
+    "banner_aspect_ratio": "original",
+    "columns": "2",
+    "columns_mobile": "1",
+    "format": "grid",
+    "gap": 16,
+    "horizontal_padding": 0,
+    "section_width": "page",
+    "vertical_padding": 0
+   },
+   "type": "banners"
+  },
+  "featured_products_1": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42762537,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Bolsas femininas"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "slideshow": {
+   "block_order": [
+    "slide_1",
+    "slide_2",
+    "slide_3",
+    "slide_4"
+   ],
+   "blocks": {
+    "slide_1": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver bolsas femininas",
+        "link": "/bolsas/bolsas-femininas/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Bolsas femininas para todo dia"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "De ombro, de mão, transversal ou sacola."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:7462a5e9-7741-48ec-8b79-299808405623",
+      "image_mobile": "@media-lib:88aaf06a-5ed6-4273-b2de-4a4f87201730",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    },
+    "slide_2": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver bolsas escolares",
+        "link": "/bolsas/bolsas-escolares/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Volta às aulas com mochila nova"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "Modelos coloridos, com bolso na frente para o estojo."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:379b1405-6926-4f87-bb9b-68cf0b95b9bc",
+      "image_mobile": "@media-lib:e440dc5d-3a2d-4b2b-a18b-13eb15d8131d",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    },
+    "slide_3": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "custom_background_color": "#FFFFFF",
+        "custom_text_color": "#000000",
+        "label": "Ver bolsas masculinas",
+        "link": "/bolsas/bolsas-masculinas/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Bolsas masculinas para o trabalho"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "Pasta executiva, pasta carteiro e mochila."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:06c096f3-b45a-4a79-9196-e3ab5fa45b1e",
+      "image_mobile": "@media-lib:4e7641a5-6889-4fa0-bdc7-77a07582c127",
+      "show_overlay": false,
+      "text_color": "#FFFFFF",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    },
+    "slide_4": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver malas de viagem",
+        "link": "/malas-de-viagem/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Arrume as malas"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "Mala de rodinha para a viagem longa, bolsa de viagem para o fim de semana."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:2a50eeaa-4a45-4916-a36c-1ce70bbec18a",
+      "image_mobile": "@media-lib:55f58544-b999-41b7-a350-c7c13fdbf43a",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    }
+   },
+   "settings": {
+    "auto_height": false,
+    "autoplay": true,
+    "autoplay_speed": 6,
+    "height_full": 75,
+    "section_width": "full"
+   },
+   "type": "slideshow"
+  },
+  "confianca": {
+   "block_order": [
+    "grupo"
+   ],
+   "blocks": {
+    "grupo": {
+     "block_order": [
+      "lojas",
+      "pix",
+      "troca",
+      "segura"
+     ],
+     "blocks": {
+      "lojas": {
+       "settings": {
+        "description": "Retire sua compra sem pagar frete",
+        "icon": "store",
+        "icon_source": "design",
+        "title": "3 lojas em Itaberaba"
+       },
+       "type": "icon-text-item"
+      },
+      "pix": {
+       "settings": {
+        "description": "Escolha Pix na finalização da compra",
+        "icon": "cash",
+        "icon_source": "design",
+        "title": "10% de desconto no Pix"
+       },
+       "type": "icon-text-item"
+      },
+      "segura": {
+       "settings": {
+        "description": "Seus dados ficam protegidos",
+        "icon": "security",
+        "icon_source": "design",
+        "title": "Compra segura"
+       },
+       "type": "icon-text-item"
+      },
+      "troca": {
+       "settings": {
+        "description": "Troque em qualquer uma das lojas físicas",
+        "icon": "returns",
+        "icon_source": "design",
+        "title": "Troca na loja"
+       },
+       "type": "icon-text-item"
+      }
+     },
+     "settings": {
+      "alignment": "left",
+      "description_size": "paragraph_small",
+      "gap": 16,
+      "icon_position": "horizontal",
+      "icon_size": 36,
+      "mobile_format": "carousel",
+      "title_size": "paragraph"
+     },
+     "type": "icon-text-group"
+    }
+   },
+   "settings": {
+    "alignment": "center",
+    "background_color": "#F4F4F5",
+    "gap": 24,
+    "icon_color": "#000000",
+    "section_width": "full",
+    "vertical_padding": 32
+   },
+   "type": "icon-text"
+  },
+  "departamentos": {
+   "block_order": [
+    "d_femininas",
+    "d_masculinas",
+    "d_viagem",
+    "d_escolares",
+    "d_mochilas",
+    "d_malas",
+    "d_carteiras",
+    "d_joias",
+    "d_acessorios",
+    "d_beleza"
+   ],
+   "blocks": {
+    "d_acessorios": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Acessórios"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:3fcbd1db-b69a-4878-ab5e-efe7e18a23bd",
+      "link": "/acessorios/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_beleza": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Beleza"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:63cb2e88-3dae-4698-bd14-34fcb29beda5",
+      "link": "/beleza/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_carteiras": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Carteiras"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:758fb44a-dff5-459b-a5d3-66b256ada5e2",
+      "link": "/carteiras/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_escolares": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Bolsas escolares"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:c03d4e44-7953-43a8-b22f-e7aef290553b",
+      "link": "/bolsas/bolsas-escolares/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_femininas": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Bolsas femininas"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:eec00332-f978-49e9-9f37-43f329fbb25d",
+      "link": "/bolsas/bolsas-femininas/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_joias": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Joias"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:3f4c6973-7c5d-4ff1-92e0-6848b6a4ddb5",
+      "link": "/joias/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_malas": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Malas de viagem"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:c872baab-0ec0-48f9-8b5c-704613020910",
+      "link": "/malas-de-viagem/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_masculinas": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Bolsas masculinas"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:75e93630-c2db-4de1-abc3-355215e9471a",
+      "link": "/bolsas/bolsas-masculinas/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_mochilas": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Mochilas"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:9ac3e3d0-3e02-4ffa-97a6-bbb9595ce141",
+      "link": "/mochilas/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    },
+    "d_viagem": {
+     "block_order": [
+      "heading"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h5",
+        "title": "Bolsas de viagem"
+       },
+       "type": "heading"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 8,
+      "horizontal_padding": 0,
+      "image": "@media-lib:a470cf78-b0da-4bf7-a394-035bf4d3781e",
+      "link": "/bolsas/bolsas-de-viagem/",
+      "text_outside": true,
+      "vertical_padding": 12
+     },
+     "type": "banner"
+    }
+   },
+   "settings": {
+    "banner_aspect_ratio": "square",
+    "columns": "4",
+    "columns_mobile": "2",
+    "format": "grid",
+    "format_mobile": "slider",
+    "gap": 16,
+    "section_width": "page",
+    "use_different_mobile_format": false,
+    "vertical_padding": 24
+   },
+   "type": "banners"
+  },
+  "departamentos_titulo": {
+   "block_order": [
+    "heading"
+   ],
+   "blocks": {
+    "heading": {
+     "settings": {
+      "size": "h3",
+      "title": "Compre por departamento"
+     },
+     "type": "heading"
+    }
+   },
+   "settings": {
+    "alignment": "center",
+    "gap": 8,
+    "vertical_padding": 32
+   },
+   "type": "rich-text"
+  },
+  "faq": {
+   "block_order": [
+    "heading",
+    "grupo"
+   ],
+   "blocks": {
+    "grupo": {
+     "block_order": [
+      "lista"
+     ],
+     "blocks": {
+      "lista": {
+       "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
+       ],
+       "blocks": {
+        "q1": {
+         "settings": {
+          "answer": "<p>Digite seu CEP no carrinho para ver as opções de frete e o prazo para o seu endereço.</p>",
+          "open_default": true,
+          "question": "Vocês entregam na minha cidade?"
+         },
+         "type": "faq-item"
+        },
+        "q2": {
+         "settings": {
+          "answer": "<p>Pode. Na finalização da compra, escolha retirar em uma das 3 lojas do Centro de Itaberaba e não pague frete.</p>",
+          "open_default": false,
+          "question": "Posso retirar na loja?"
+         },
+         "type": "faq-item"
+        },
+        "q3": {
+         "settings": {
+          "answer": "<p>Leve o produto com a etiqueta a qualquer uma das 3 lojas ou escreva para a gente pela página de contato. Pelo Código de Defesa do Consumidor, você tem 7 dias depois de receber para desistir de uma compra feita pelo site.</p>",
+          "open_default": false,
+          "question": "Como faço uma troca?"
+         },
+         "type": "faq-item"
+        },
+        "q4": {
+         "settings": {
+          "answer": "<p>Cartão de crédito parcelado ou Pix com 10% de desconto. O valor com desconto aparece na finalização da compra.</p>",
+          "open_default": false,
+          "question": "Quais formas de pagamento vocês aceitam?"
+         },
+         "type": "faq-item"
+        },
+        "q5": {
+         "settings": {
+          "answer": "<p>Cada produto traz altura, largura e profundidade na descrição. Se ficar em dúvida, pergunte pela página de contato antes de comprar.</p>",
+          "open_default": false,
+          "question": "Como sei o tamanho da bolsa?"
+         },
+         "type": "faq-item"
+        }
+       },
+       "settings": {
+        "horizontal_padding": 0,
+        "vertical_padding": 0
+       },
+       "type": "faq-list"
+      }
+     },
+     "settings": {
+      "gap": 32
+     },
+     "type": "faq-group"
+    },
+    "heading": {
+     "settings": {
+      "size": "h3",
+      "title": "Perguntas frequentes"
+     },
+     "type": "heading"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 32,
+    "section_width": "page",
+    "vertical_padding": 56
+   },
+   "type": "faq"
+  },
+  "sobre": {
+   "block_order": [
+    "conteudo"
+   ],
+   "blocks": {
+    "conteudo": {
+     "block_order": [
+      "image",
+      "text_group"
+     ],
+     "blocks": {
+      "image": {
+       "settings": {
+        "image": "@media-lib:e1349230-6e39-4e98-ad3f-6c67ecd439fa",
+        "width": "fill"
+       },
+       "type": "image"
+      },
+      "text_group": {
+       "block_order": [
+        "heading",
+        "text",
+        "button"
+       ],
+       "blocks": {
+        "button": {
+         "settings": {
+          "label": "Fale com a gente",
+          "link": "/contato/",
+          "size": "medium",
+          "variant": "secondary"
+         },
+         "type": "button"
+        },
+        "heading": {
+         "settings": {
+          "size": "h3",
+          "title": "Três lojas no Centro de Itaberaba"
+         },
+         "type": "heading"
+        },
+        "text": {
+         "settings": {
+          "size": "paragraph",
+          "text": "<p>A Arte Bolsas & Acessórios atende Itaberaba e as cidades da região em 3 lojas no Centro: Rua Ramiro Pimentel, 157, Rua Flávio Silvany, 93, e Av. Getúlio Vargas, 335.</p><p>Aqui no site estão as mesmas peças das prateleiras. Você compra de casa e escolhe entre receber no endereço ou retirar na loja mais perto.</p>"
+         },
+         "type": "text"
+        }
+       },
+       "settings": {
+        "alignment": "start",
+        "gap": 16,
+        "horizontal_padding": 40,
+        "vertical_padding": 40
+       },
+       "type": "text-group"
+      }
+     },
+     "settings": {
+      "gap": 0
+     },
+     "type": "image-with-text"
+    }
+   },
+   "settings": {
+    "background_color": "#FFFFFF",
+    "section_width": "page",
+    "vertical_padding": 48
+   },
+   "type": "image-with-text"
+  },
+  "dupla_acessorios": {
+   "block_order": [
+    "b_acessorios",
+    "b_beleza"
+   ],
+   "blocks": {
+    "b_acessorios": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver acessórios",
+        "link": "/acessorios/",
+        "size": "medium",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Óculos, cintos e lenços"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph",
+        "text": "Para usar com a bolsa nova"
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "top",
+      "gap": 8,
+      "horizontal_padding": 32,
+      "image": "@media-lib:8452eda2-8065-47b4-bc34-c6ac1003c9b5",
+      "link": "/acessorios/",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "text_outside": false,
+      "vertical_padding": 32
+     },
+     "type": "banner"
+    },
+    "b_beleza": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver beleza",
+        "link": "/beleza/",
+        "size": "medium",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Beleza a partir de R$ 10"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph",
+        "text": "Maquiagem, perfume e frasqueira"
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "top",
+      "gap": 8,
+      "horizontal_padding": 32,
+      "image": "@media-lib:a13d2100-507b-4659-84f4-e8e8c94c06e8",
+      "link": "/beleza/",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "text_outside": false,
+      "vertical_padding": 32
+     },
+     "type": "banner"
+    }
+   },
+   "settings": {
+    "banner_aspect_ratio": "original",
+    "columns": "2",
+    "columns_mobile": "1",
+    "format": "grid",
+    "gap": 16,
+    "horizontal_padding": 0,
+    "section_width": "page",
+    "vertical_padding": 0
+   },
+   "type": "banners"
+  },
+  "faixa_escolares": {
+   "block_order": [
+    "faixa"
+   ],
+   "blocks": {
+    "faixa": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver bolsas escolares",
+        "link": "/bolsas/bolsas-escolares/",
+        "size": "medium",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 40,
+        "custom_mobile_font_size": 26,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Quem escolhe a cor é o aluno"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph",
+        "text": "Mochilas escolares com bolso na frente e nas laterais."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 12,
+      "horizontal_padding": 48,
+      "image": "@media-lib:59ed89d4-fbcf-4b1e-a139-76910b2f1576",
+      "image_mobile": "@media-lib:605bbe11-a55f-42d1-9453-67b38d2d36e3",
+      "link": "/bolsas/bolsas-escolares/",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "text_outside": false,
+      "use_mobile_image": true,
+      "vertical_padding": 32
+     },
+     "type": "banner"
+    }
+   },
+   "settings": {
+    "banner_aspect_ratio": "original",
+    "columns": "1",
+    "columns_mobile": "1",
+    "format": "grid",
+    "gap": 0,
+    "horizontal_padding": 0,
+    "section_width": "full",
+    "vertical_padding": 0
+   },
+   "type": "banners"
+  },
+  "faixa_joias": {
+   "block_order": [
+    "faixa"
+   ],
+   "blocks": {
+    "faixa": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver joias",
+        "link": "/joias/",
+        "size": "medium",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 40,
+        "custom_mobile_font_size": 26,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Brincos, colares e conjuntos"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph",
+        "text": "Nas cores dourada, prateada e rosé."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 12,
+      "horizontal_padding": 48,
+      "image": "@media-lib:5ffb13e2-3b4b-4780-9137-8fe1f562541e",
+      "image_mobile": "@media-lib:489116a2-e848-480a-96bd-f9557dbc7606",
+      "link": "/joias/",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "text_outside": false,
+      "use_mobile_image": true,
+      "vertical_padding": 32
+     },
+     "type": "banner"
+    }
+   },
+   "settings": {
+    "banner_aspect_ratio": "original",
+    "columns": "1",
+    "columns_mobile": "1",
+    "format": "grid",
+    "gap": 0,
+    "horizontal_padding": 0,
+    "section_width": "full",
+    "vertical_padding": 0
+   },
+   "type": "banners"
+  },
+  "faixa_malas": {
+   "block_order": [
+    "faixa"
+   ],
+   "blocks": {
+    "faixa": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver malas de viagem",
+        "link": "/malas-de-viagem/",
+        "size": "medium",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 40,
+        "custom_mobile_font_size": 26,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Uma mala ou o kit com 3"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph",
+        "text": "Malas rígidas de rodinha, avulsas ou em kit."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 12,
+      "horizontal_padding": 48,
+      "image": "@media-lib:c12599d6-f445-4937-ae5a-3350fffd9881",
+      "image_mobile": "@media-lib:1eee537b-6c54-4887-824e-73272803ffaa",
+      "link": "/malas-de-viagem/",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "text_outside": false,
+      "use_mobile_image": true,
+      "vertical_padding": 32
+     },
+     "type": "banner"
+    }
+   },
+   "settings": {
+    "banner_aspect_ratio": "original",
+    "columns": "1",
+    "columns_mobile": "1",
+    "format": "grid",
+    "gap": 0,
+    "horizontal_padding": 0,
+    "section_width": "full",
+    "vertical_padding": 0
+   },
+   "type": "banners"
+  },
+  "prat_acessorios": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42753823,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Acessórios"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todos",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_beleza": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42753822,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Beleza"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todos",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_carteiras": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42753821,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Carteiras"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_escolares": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42762541,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Bolsas escolares"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_joias": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42762542,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Joias"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_malas": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42753809,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Malas de viagem"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_masculinas": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42762539,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Bolsas masculinas"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_mochilas": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42753808,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Mochilas"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "prat_viagem": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42762540,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Bolsas de viagem"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  }
+ }
+}

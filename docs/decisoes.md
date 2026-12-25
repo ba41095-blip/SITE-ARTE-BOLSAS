@@ -2,6 +2,23 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-25: Uma seção por categoria, banners novos e catálogo de demonstração
+
+- **Pedido:** deixar o segundo site (`15181268`) mais completo, com banners melhores, uma seção para cada categoria e mais produtos simulados. Categorias novas: bolsas de viagem, masculinas, femininas, escolares e joias.
+- **Categorias:** Bolsas Femininas (42762537), Masculinas (42762539), de Viagem (42762540) e Escolares (42762541) ficam dentro de Bolsas; Joias (42762542) é principal. Nomes no plural, para combinar com as demais.
+- **Página inicial (21 seções):** 4 banners no topo, vantagens, 10 departamentos, 10 prateleiras (uma por categoria, com "Ver todas"), 2 duplas e 3 faixas de banner, sobre e perguntas frequentes.
+- **Menu:** segunda linha cinza com os 4 tipos de bolsa. No celular, ficam em Produtos > Bolsas.
+- **Produtos:** 38 simulados novos, 46 no total, todos com a etiqueta `demo` e aviso no começo da descrição. Preços e estoque são inventados. **Apagar antes do lançamento** (filtrar por `demo`).
+- **Produtos e categorias são da loja,** não do tema: aparecem também no rascunho laranja e no tema publicado.
+- **Fotos:** Adobe Stock, licença gratuita obtida pela conta conectada. Não são produtos nem clientes da Arte Bolsas. Só as versões tratadas ficam no repositório. Trocar pelas fotos reais.
+- **Arquivos:** `assets/banners/segundo-site/` (com `compor.py`, que depende dos originais baixados), `assets/fotos-produtos/simulados/`, cópia do tema em `temas/segundo-site-categorias/`.
+- **Capturas:** `docs/referencias/rascunho/segundo-site-categorias.jpg` e `segundo-site-categorias-celular.jpg`.
+- **Não testado daqui:** a troca automática do carrossel e as setas, porque os scripts do tema vêm de `ftp-cdn.mitiendanube.com`, bloqueado neste ambiente. Conferir na prévia.
+
+Números no Adobe Stock, produtos: bolsa-vinho 1497453587, bolsa-rosa-flap 357675673, bolsa-cinza-rebites 547370574, bolsa-sino-caramelo 849500707, sacola-caramelo 1372183408, pasta-lona-couro 252807889, transversal-masculina-preta 452078649, pasta-executiva-preta 818826117, bolsa-viagem-azul 774194275, bolsa-viagem-preta 685754901, bolsa-viagem-lona 475599819, bolsa-viagem-vermelha 422217890, escolar-azul 289871883, escolar-colorida/celeste/vermelha/laranja 849319751, mochila-branca 293293457, mochila-amarela 259495598, mochila-preta 314408846, mala-grafite 76092299, kit-malas-pretas 462274359, mala-prata 391497449, mala-roxa 226211631, carteira-verniz 282229839, carteira-mostarda 226438875, carteira-telha 252653813, argolas 1243320287, colar-coracao 832664256, colar-medalha 207975741, conjunto-gota 318622687, brinco-flor 822297762, oculos-gatinho 526312005, oculos-redondo 139347799, cinto 304507321, gloss 290754040, po-compacto 384844937, perfume 68207665.
+
+Números no Adobe Stock, banners: femininas 218820731, escolares 518230479, masculinas 305273462, viagem 463654558, dupla-masculinas 1875309123, dupla-viagem 495929234, dupla-acessorios 352400081, dupla-beleza 280518722, faixa-joias 511571757.
+
 ## 2026-12-25: Foco no segundo site (preto e branco)
 
 - **Decisão:** o trabalho continua no rascunho "Site arte bolsas padrao" (`15181268`). O laranja (`15176930`) fica parado.

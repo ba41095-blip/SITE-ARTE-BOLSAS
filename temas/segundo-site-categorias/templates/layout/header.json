@@ -1,0 +1,161 @@
+{
+ "name": "t:names.header",
+ "order": [
+  "navigation_bar",
+  "header",
+  "tipos_bolsa"
+ ],
+ "sections": {
+  "header": {
+   "block_order": [
+    "logo",
+    "utilities",
+    "navigation"
+   ],
+   "blocks": {
+    "logo": {
+     "settings": {
+      "height": 42,
+      "use_different_mobile_height": false
+     },
+     "type": "header-logo"
+    },
+    "navigation": {
+     "settings": {
+      "nav_alignment_desktop": "center",
+      "nav_divider_color": "transparent",
+      "nav_uppercase": false,
+      "show_categories_link": false,
+      "show_mobile_categories": true,
+      "show_secondary_menu": false,
+      "vertical_padding": 14
+     },
+     "type": "header-navigation"
+    },
+    "utilities": {
+     "settings": {
+      "cart_icon": "bag",
+      "format": "icons",
+      "search_type": "icon",
+      "show_languages_header": false
+     },
+     "type": "header-utilities"
+    }
+   },
+   "settings": {
+    "background_color": "#FFFFFF",
+    "horizontal_padding": 40,
+    "horizontal_padding_mobile": 28,
+    "logo_position_desktop": "center",
+    "section_width": "full",
+    "text_color": "#000000",
+    "use_different_mobile_padding": true,
+    "vertical_padding": 12,
+    "vertical_padding_mobile": 16
+   },
+   "type": "header"
+  },
+  "navigation_bar": {
+   "block_order": [
+    "nav_icon_text"
+   ],
+   "blocks": {
+    "nav_icon_text": {
+     "block_order": [
+      "item_1",
+      "item_2"
+     ],
+     "blocks": {
+      "item_1": {
+       "settings": {
+        "description": "Retire grátis em uma das 3 lojas",
+        "icon": "store",
+        "icon_source": "design"
+       },
+       "type": "nav-icon-text-item"
+      },
+      "item_2": {
+       "settings": {
+        "description": "10% de desconto no Pix",
+        "icon": "cash",
+        "icon_source": "design"
+       },
+       "type": "nav-icon-text-item"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 24
+     },
+     "type": "nav-icon-text-group"
+    }
+   },
+   "settings": {
+    "background_color": "#000000",
+    "horizontal_padding": 32,
+    "section_width": "full"
+   },
+   "type": "navigation-bar"
+  },
+  "tipos_bolsa": {
+   "block_order": [
+    "tipos"
+   ],
+   "blocks": {
+    "tipos": {
+     "block_order": [
+      "t1",
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "blocks": {
+      "t1": {
+       "settings": {
+        "link": "/bolsas/bolsas-femininas/",
+        "text": "Bolsas femininas"
+       },
+       "type": "announcement"
+      },
+      "t2": {
+       "settings": {
+        "link": "/bolsas/bolsas-masculinas/",
+        "text": "Bolsas masculinas"
+       },
+       "type": "announcement"
+      },
+      "t3": {
+       "settings": {
+        "link": "/bolsas/bolsas-de-viagem/",
+        "text": "Bolsas de viagem"
+       },
+       "type": "announcement"
+      },
+      "t4": {
+       "settings": {
+        "link": "/bolsas/bolsas-escolares/",
+        "text": "Bolsas escolares"
+       },
+       "type": "announcement"
+      }
+     },
+     "settings": {
+      "alignment": "center",
+      "gap": 40
+     },
+     "type": "nav-announcements"
+    }
+   },
+   "settings": {
+    "background_color": "#F2F2F2",
+    "horizontal_padding": 32,
+    "mobile_placement": "menu",
+    "section_width": "full",
+    "text_color": "#000000",
+    "vertical_padding": 10
+   },
+   "type": "navigation-bar"
+  }
+ },
+ "type": "header"
+}
