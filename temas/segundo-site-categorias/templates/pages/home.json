@@ -11,7 +11,6 @@
   "faixa_escolares",
   "prat_escolares",
   "prat_mochilas",
-  "faixa_malas",
   "prat_malas",
   "faixa_joias",
   "prat_joias",
@@ -20,6 +19,8 @@
   "prat_acessorios",
   "prat_beleza",
   "sobre",
+  "fotos_titulo",
+  "fotos_loja",
   "faq"
  ],
  "sections": {
@@ -135,275 +136,6 @@
     "vertical_padding": 0
    },
    "type": "banners"
-  },
-  "featured_products_1": {
-   "block_order": [
-    "topo",
-    "products"
-   ],
-   "blocks": {
-    "products": {
-     "settings": {
-      "columns": "4",
-      "columns_mobile": "2",
-      "format": "slider",
-      "max_products": 12,
-      "products_source": {
-       "id": 42762537,
-       "kind": "category"
-      }
-     },
-     "type": "products"
-    },
-    "topo": {
-     "block_order": [
-      "heading",
-      "ver"
-     ],
-     "blocks": {
-      "heading": {
-       "settings": {
-        "size": "h3",
-        "title": "Bolsas femininas"
-       },
-       "type": "heading"
-      },
-      "ver": {
-       "settings": {
-        "label": "Ver todas",
-        "size": "medium",
-        "variant": "tertiary"
-       },
-       "type": "view-all-button"
-      }
-     },
-     "settings": {
-      "alignment": "start",
-      "direction": "row",
-      "width": "fill"
-     },
-     "type": "group"
-    }
-   },
-   "settings": {
-    "alignment": "left",
-    "gap": 24,
-    "section_width": "page",
-    "vertical_padding": 28
-   },
-   "type": "product-list"
-  },
-  "slideshow": {
-   "block_order": [
-    "slide_1",
-    "slide_2",
-    "slide_3",
-    "slide_4"
-   ],
-   "blocks": {
-    "slide_1": {
-     "block_order": [
-      "heading",
-      "text",
-      "button"
-     ],
-     "blocks": {
-      "button": {
-       "settings": {
-        "label": "Ver bolsas femininas",
-        "link": "/bolsas/bolsas-femininas/",
-        "size": "big",
-        "variant": "primary"
-       },
-       "type": "button"
-      },
-      "heading": {
-       "settings": {
-        "custom_font_size": 52,
-        "custom_mobile_font_size": 28,
-        "mobile_font_size": true,
-        "size": "custom",
-        "title": "Bolsas femininas para todo dia"
-       },
-       "type": "heading"
-      },
-      "text": {
-       "settings": {
-        "size": "paragraph_big",
-        "text": "De ombro, de mão, transversal ou sacola."
-       },
-       "type": "text"
-      }
-     },
-     "settings": {
-      "alignment": "start",
-      "alignment_vertical": "center",
-      "gap": 16,
-      "horizontal_padding": 48,
-      "image": "@media-lib:7462a5e9-7741-48ec-8b79-299808405623",
-      "image_mobile": "@media-lib:88aaf06a-5ed6-4273-b2de-4a4f87201730",
-      "show_overlay": false,
-      "text_color": "#000000",
-      "use_mobile_image": true,
-      "vertical_padding": 48
-     },
-     "type": "slide"
-    },
-    "slide_2": {
-     "block_order": [
-      "heading",
-      "text",
-      "button"
-     ],
-     "blocks": {
-      "button": {
-       "settings": {
-        "label": "Ver bolsas escolares",
-        "link": "/bolsas/bolsas-escolares/",
-        "size": "big",
-        "variant": "primary"
-       },
-       "type": "button"
-      },
-      "heading": {
-       "settings": {
-        "custom_font_size": 52,
-        "custom_mobile_font_size": 28,
-        "mobile_font_size": true,
-        "size": "custom",
-        "title": "Volta às aulas com mochila nova"
-       },
-       "type": "heading"
-      },
-      "text": {
-       "settings": {
-        "size": "paragraph_big",
-        "text": "Modelos coloridos, com bolso na frente para o estojo."
-       },
-       "type": "text"
-      }
-     },
-     "settings": {
-      "alignment": "start",
-      "alignment_vertical": "center",
-      "gap": 16,
-      "horizontal_padding": 48,
-      "image": "@media-lib:379b1405-6926-4f87-bb9b-68cf0b95b9bc",
-      "image_mobile": "@media-lib:e440dc5d-3a2d-4b2b-a18b-13eb15d8131d",
-      "show_overlay": false,
-      "text_color": "#000000",
-      "use_mobile_image": true,
-      "vertical_padding": 48
-     },
-     "type": "slide"
-    },
-    "slide_3": {
-     "block_order": [
-      "heading",
-      "text",
-      "button"
-     ],
-     "blocks": {
-      "button": {
-       "settings": {
-        "custom_background_color": "#FFFFFF",
-        "custom_text_color": "#000000",
-        "label": "Ver bolsas masculinas",
-        "link": "/bolsas/bolsas-masculinas/",
-        "size": "big",
-        "variant": "primary"
-       },
-       "type": "button"
-      },
-      "heading": {
-       "settings": {
-        "custom_font_size": 52,
-        "custom_mobile_font_size": 28,
-        "mobile_font_size": true,
-        "size": "custom",
-        "title": "Bolsas masculinas para o trabalho"
-       },
-       "type": "heading"
-      },
-      "text": {
-       "settings": {
-        "size": "paragraph_big",
-        "text": "Pasta executiva, pasta carteiro e mochila."
-       },
-       "type": "text"
-      }
-     },
-     "settings": {
-      "alignment": "start",
-      "alignment_vertical": "center",
-      "gap": 16,
-      "horizontal_padding": 48,
-      "image": "@media-lib:06c096f3-b45a-4a79-9196-e3ab5fa45b1e",
-      "image_mobile": "@media-lib:4e7641a5-6889-4fa0-bdc7-77a07582c127",
-      "show_overlay": false,
-      "text_color": "#FFFFFF",
-      "use_mobile_image": true,
-      "vertical_padding": 48
-     },
-     "type": "slide"
-    },
-    "slide_4": {
-     "block_order": [
-      "heading",
-      "text",
-      "button"
-     ],
-     "blocks": {
-      "button": {
-       "settings": {
-        "label": "Ver malas de viagem",
-        "link": "/malas-de-viagem/",
-        "size": "big",
-        "variant": "primary"
-       },
-       "type": "button"
-      },
-      "heading": {
-       "settings": {
-        "custom_font_size": 52,
-        "custom_mobile_font_size": 28,
-        "mobile_font_size": true,
-        "size": "custom",
-        "title": "Arrume as malas"
-       },
-       "type": "heading"
-      },
-      "text": {
-       "settings": {
-        "size": "paragraph_big",
-        "text": "Mala de rodinha para a viagem longa, bolsa de viagem para o fim de semana."
-       },
-       "type": "text"
-      }
-     },
-     "settings": {
-      "alignment": "start",
-      "alignment_vertical": "center",
-      "gap": 16,
-      "horizontal_padding": 48,
-      "image": "@media-lib:2a50eeaa-4a45-4916-a36c-1ce70bbec18a",
-      "image_mobile": "@media-lib:55f58544-b999-41b7-a350-c7c13fdbf43a",
-      "show_overlay": false,
-      "text_color": "#000000",
-      "use_mobile_image": true,
-      "vertical_padding": 48
-     },
-     "type": "slide"
-    }
-   },
-   "settings": {
-    "auto_height": false,
-    "autoplay": true,
-    "autoplay_speed": 6,
-    "height_full": 75,
-    "section_width": "full"
-   },
-   "type": "slideshow"
   },
   "confianca": {
    "block_order": [
@@ -580,7 +312,7 @@
       "alignment": "center",
       "gap": 8,
       "horizontal_padding": 0,
-      "image": "@media-lib:c03d4e44-7953-43a8-b22f-e7aef290553b",
+      "image": "@media-lib:911db83c-b1b1-4b3e-ae9d-28e10cd49733",
       "link": "/bolsas/bolsas-escolares/",
       "text_outside": true,
       "vertical_padding": 12
@@ -604,7 +336,7 @@
       "alignment": "center",
       "gap": 8,
       "horizontal_padding": 0,
-      "image": "@media-lib:eec00332-f978-49e9-9f37-43f329fbb25d",
+      "image": "@media-lib:fdcd0f1e-86aa-4399-b048-b8f129e7dc07",
       "link": "/bolsas/bolsas-femininas/",
       "text_outside": true,
       "vertical_padding": 12
@@ -628,7 +360,7 @@
       "alignment": "center",
       "gap": 8,
       "horizontal_padding": 0,
-      "image": "@media-lib:3f4c6973-7c5d-4ff1-92e0-6848b6a4ddb5",
+      "image": "@media-lib:1f196fbe-95e9-4f96-882b-28f8bc01127d",
       "link": "/joias/",
       "text_outside": true,
       "vertical_padding": 12
@@ -676,7 +408,7 @@
       "alignment": "center",
       "gap": 8,
       "horizontal_padding": 0,
-      "image": "@media-lib:75e93630-c2db-4de1-abc3-355215e9471a",
+      "image": "@media-lib:72944e01-eac7-4671-829c-bf7d1c23dc9c",
       "link": "/bolsas/bolsas-masculinas/",
       "text_outside": true,
       "vertical_padding": 12
@@ -724,7 +456,7 @@
       "alignment": "center",
       "gap": 8,
       "horizontal_padding": 0,
-      "image": "@media-lib:a470cf78-b0da-4bf7-a394-035bf4d3781e",
+      "image": "@media-lib:a50b2aec-fc3a-47d5-8533-bb43290b3c91",
       "link": "/bolsas/bolsas-de-viagem/",
       "text_outside": true,
       "vertical_padding": 12
@@ -764,166 +496,6 @@
     "vertical_padding": 32
    },
    "type": "rich-text"
-  },
-  "faq": {
-   "block_order": [
-    "heading",
-    "grupo"
-   ],
-   "blocks": {
-    "grupo": {
-     "block_order": [
-      "lista"
-     ],
-     "blocks": {
-      "lista": {
-       "block_order": [
-        "q1",
-        "q2",
-        "q3",
-        "q4",
-        "q5"
-       ],
-       "blocks": {
-        "q1": {
-         "settings": {
-          "answer": "<p>Digite seu CEP no carrinho para ver as opções de frete e o prazo para o seu endereço.</p>",
-          "open_default": true,
-          "question": "Vocês entregam na minha cidade?"
-         },
-         "type": "faq-item"
-        },
-        "q2": {
-         "settings": {
-          "answer": "<p>Pode. Na finalização da compra, escolha retirar em uma das 3 lojas do Centro de Itaberaba e não pague frete.</p>",
-          "open_default": false,
-          "question": "Posso retirar na loja?"
-         },
-         "type": "faq-item"
-        },
-        "q3": {
-         "settings": {
-          "answer": "<p>Leve o produto com a etiqueta a qualquer uma das 3 lojas ou escreva para a gente pela página de contato. Pelo Código de Defesa do Consumidor, você tem 7 dias depois de receber para desistir de uma compra feita pelo site.</p>",
-          "open_default": false,
-          "question": "Como faço uma troca?"
-         },
-         "type": "faq-item"
-        },
-        "q4": {
-         "settings": {
-          "answer": "<p>Cartão de crédito parcelado ou Pix com 10% de desconto. O valor com desconto aparece na finalização da compra.</p>",
-          "open_default": false,
-          "question": "Quais formas de pagamento vocês aceitam?"
-         },
-         "type": "faq-item"
-        },
-        "q5": {
-         "settings": {
-          "answer": "<p>Cada produto traz altura, largura e profundidade na descrição. Se ficar em dúvida, pergunte pela página de contato antes de comprar.</p>",
-          "open_default": false,
-          "question": "Como sei o tamanho da bolsa?"
-         },
-         "type": "faq-item"
-        }
-       },
-       "settings": {
-        "horizontal_padding": 0,
-        "vertical_padding": 0
-       },
-       "type": "faq-list"
-      }
-     },
-     "settings": {
-      "gap": 32
-     },
-     "type": "faq-group"
-    },
-    "heading": {
-     "settings": {
-      "size": "h3",
-      "title": "Perguntas frequentes"
-     },
-     "type": "heading"
-    }
-   },
-   "settings": {
-    "alignment": "left",
-    "gap": 32,
-    "section_width": "page",
-    "vertical_padding": 56
-   },
-   "type": "faq"
-  },
-  "sobre": {
-   "block_order": [
-    "conteudo"
-   ],
-   "blocks": {
-    "conteudo": {
-     "block_order": [
-      "image",
-      "text_group"
-     ],
-     "blocks": {
-      "image": {
-       "settings": {
-        "image": "@media-lib:e1349230-6e39-4e98-ad3f-6c67ecd439fa",
-        "width": "fill"
-       },
-       "type": "image"
-      },
-      "text_group": {
-       "block_order": [
-        "heading",
-        "text",
-        "button"
-       ],
-       "blocks": {
-        "button": {
-         "settings": {
-          "label": "Fale com a gente",
-          "link": "/contato/",
-          "size": "medium",
-          "variant": "secondary"
-         },
-         "type": "button"
-        },
-        "heading": {
-         "settings": {
-          "size": "h3",
-          "title": "Três lojas no Centro de Itaberaba"
-         },
-         "type": "heading"
-        },
-        "text": {
-         "settings": {
-          "size": "paragraph",
-          "text": "<p>A Arte Bolsas & Acessórios atende Itaberaba e as cidades da região em 3 lojas no Centro: Rua Ramiro Pimentel, 157, Rua Flávio Silvany, 93, e Av. Getúlio Vargas, 335.</p><p>Aqui no site estão as mesmas peças das prateleiras. Você compra de casa e escolhe entre receber no endereço ou retirar na loja mais perto.</p>"
-         },
-         "type": "text"
-        }
-       },
-       "settings": {
-        "alignment": "start",
-        "gap": 16,
-        "horizontal_padding": 40,
-        "vertical_padding": 40
-       },
-       "type": "text-group"
-      }
-     },
-     "settings": {
-      "gap": 0
-     },
-     "type": "image-with-text"
-    }
-   },
-   "settings": {
-    "background_color": "#FFFFFF",
-    "section_width": "page",
-    "vertical_padding": 48
-   },
-   "type": "image-with-text"
   },
   "dupla_acessorios": {
    "block_order": [
@@ -995,14 +567,14 @@
       "heading": {
        "settings": {
         "size": "h3",
-        "title": "Beleza a partir de R$ 10"
+        "title": "Beleza para levar na bolsa"
        },
        "type": "heading"
       },
       "text": {
        "settings": {
         "size": "paragraph",
-        "text": "Maquiagem, perfume e frasqueira"
+        "text": "Perfume, pincéis e necessaire"
        },
        "type": "text"
       }
@@ -1078,8 +650,8 @@
       "alignment_vertical": "center",
       "gap": 12,
       "horizontal_padding": 48,
-      "image": "@media-lib:59ed89d4-fbcf-4b1e-a139-76910b2f1576",
-      "image_mobile": "@media-lib:605bbe11-a55f-42d1-9453-67b38d2d36e3",
+      "image": "@media-lib:9cb097ec-7508-42b0-950f-efe38cf1dc9b",
+      "image_mobile": "@media-lib:20a00bb9-f386-412e-8d7f-7d4fd84f2179",
       "link": "/bolsas/bolsas-escolares/",
       "show_overlay": false,
       "text_color": "#000000",
@@ -1237,6 +809,261 @@
     "vertical_padding": 0
    },
    "type": "banners"
+  },
+  "faq": {
+   "block_order": [
+    "heading",
+    "grupo"
+   ],
+   "blocks": {
+    "grupo": {
+     "block_order": [
+      "lista"
+     ],
+     "blocks": {
+      "lista": {
+       "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
+       ],
+       "blocks": {
+        "q1": {
+         "settings": {
+          "answer": "<p>Digite seu CEP no carrinho para ver as opções de frete e o prazo para o seu endereço.</p>",
+          "open_default": true,
+          "question": "Vocês entregam na minha cidade?"
+         },
+         "type": "faq-item"
+        },
+        "q2": {
+         "settings": {
+          "answer": "<p>Pode. Na finalização da compra, escolha retirar em uma das 3 lojas do Centro de Itaberaba e não pague frete.</p>",
+          "open_default": false,
+          "question": "Posso retirar na loja?"
+         },
+         "type": "faq-item"
+        },
+        "q3": {
+         "settings": {
+          "answer": "<p>Leve o produto com a etiqueta a qualquer uma das 3 lojas ou escreva para a gente pela página de contato. Pelo Código de Defesa do Consumidor, você tem 7 dias depois de receber para desistir de uma compra feita pelo site.</p>",
+          "open_default": false,
+          "question": "Como faço uma troca?"
+         },
+         "type": "faq-item"
+        },
+        "q4": {
+         "settings": {
+          "answer": "<p>Cartão de crédito parcelado ou Pix com 10% de desconto. O valor com desconto aparece na finalização da compra.</p>",
+          "open_default": false,
+          "question": "Quais formas de pagamento vocês aceitam?"
+         },
+         "type": "faq-item"
+        },
+        "q5": {
+         "settings": {
+          "answer": "<p>Cada produto traz altura, largura e profundidade na descrição. Se ficar em dúvida, pergunte pela página de contato antes de comprar.</p>",
+          "open_default": false,
+          "question": "Como sei o tamanho da bolsa?"
+         },
+         "type": "faq-item"
+        }
+       },
+       "settings": {
+        "horizontal_padding": 0,
+        "vertical_padding": 0
+       },
+       "type": "faq-list"
+      }
+     },
+     "settings": {
+      "gap": 32
+     },
+     "type": "faq-group"
+    },
+    "heading": {
+     "settings": {
+      "size": "h3",
+      "title": "Perguntas frequentes"
+     },
+     "type": "heading"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 32,
+    "section_width": "page",
+    "vertical_padding": 56
+   },
+   "type": "faq"
+  },
+  "featured_products_1": {
+   "block_order": [
+    "topo",
+    "products"
+   ],
+   "blocks": {
+    "products": {
+     "settings": {
+      "columns": "4",
+      "columns_mobile": "2",
+      "format": "slider",
+      "max_products": 12,
+      "products_source": {
+       "id": 42762537,
+       "kind": "category"
+      }
+     },
+     "type": "products"
+    },
+    "topo": {
+     "block_order": [
+      "heading",
+      "ver"
+     ],
+     "blocks": {
+      "heading": {
+       "settings": {
+        "size": "h3",
+        "title": "Bolsas femininas"
+       },
+       "type": "heading"
+      },
+      "ver": {
+       "settings": {
+        "label": "Ver todas",
+        "size": "medium",
+        "variant": "tertiary"
+       },
+       "type": "view-all-button"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "direction": "row",
+      "width": "fill"
+     },
+     "type": "group"
+    }
+   },
+   "settings": {
+    "alignment": "left",
+    "gap": 24,
+    "section_width": "page",
+    "vertical_padding": 28
+   },
+   "type": "product-list"
+  },
+  "fotos_loja": {
+   "block_order": [
+    "f_fachada",
+    "f_bolsas",
+    "f_malas",
+    "f_mochilas",
+    "f_rosa",
+    "f_caramelo"
+   ],
+   "blocks": {
+    "f_bolsas": {
+     "block_order": [],
+     "blocks": {},
+     "settings": {
+      "image": "@media-lib:9693955d-847f-4a46-9e4e-99446f5c678a",
+      "link": "/bolsas/bolsas-femininas/",
+      "show_overlay": false,
+      "text_outside": false
+     },
+     "type": "banner"
+    },
+    "f_caramelo": {
+     "block_order": [],
+     "blocks": {},
+     "settings": {
+      "image": "@media-lib:5c6b510d-2e88-4fc3-982f-cbeba11a3c7c",
+      "link": "/mochilas/",
+      "show_overlay": false,
+      "text_outside": false
+     },
+     "type": "banner"
+    },
+    "f_fachada": {
+     "block_order": [],
+     "blocks": {},
+     "settings": {
+      "image": "@media-lib:bb367cca-e381-472a-b387-d9d15dc1a958",
+      "link": "/contato/",
+      "show_overlay": false,
+      "text_outside": false
+     },
+     "type": "banner"
+    },
+    "f_malas": {
+     "block_order": [],
+     "blocks": {},
+     "settings": {
+      "image": "@media-lib:8d8adba3-a547-4bc4-b0c4-8fed2c832b02",
+      "link": "/malas-de-viagem/",
+      "show_overlay": false,
+      "text_outside": false
+     },
+     "type": "banner"
+    },
+    "f_mochilas": {
+     "block_order": [],
+     "blocks": {},
+     "settings": {
+      "image": "@media-lib:e2996803-893c-40b6-acf7-4d3f6e30eca5",
+      "link": "/mochilas/",
+      "show_overlay": false,
+      "text_outside": false
+     },
+     "type": "banner"
+    },
+    "f_rosa": {
+     "block_order": [],
+     "blocks": {},
+     "settings": {
+      "image": "@media-lib:e1e76c84-2603-432c-8426-ee510e79088e",
+      "link": "/bolsas/",
+      "show_overlay": false,
+      "text_outside": false
+     },
+     "type": "banner"
+    }
+   },
+   "settings": {
+    "banner_aspect_ratio": "original",
+    "columns": "4",
+    "columns_mobile": "2",
+    "format": "slider",
+    "gap": 16,
+    "horizontal_padding": 0,
+    "section_width": "page",
+    "vertical_padding": 0
+   },
+   "type": "banners"
+  },
+  "fotos_titulo": {
+   "block_order": [
+    "heading"
+   ],
+   "blocks": {
+    "heading": {
+     "settings": {
+      "size": "h3",
+      "title": "Veja a loja de perto"
+     },
+     "type": "heading"
+    }
+   },
+   "settings": {
+    "alignment": "center",
+    "gap": 8,
+    "vertical_padding": 32
+   },
+   "type": "rich-text"
   },
   "prat_acessorios": {
    "block_order": [
@@ -1750,6 +1577,289 @@
     "vertical_padding": 28
    },
    "type": "product-list"
+  },
+  "slideshow": {
+   "block_order": [
+    "slide_1",
+    "slide_2",
+    "slide_3",
+    "slide_4"
+   ],
+   "blocks": {
+    "slide_1": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver bolsas femininas",
+        "link": "/bolsas/bolsas-femininas/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Bolsas femininas para todo dia"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "De ombro, de mão, transversal ou sacola."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:7462a5e9-7741-48ec-8b79-299808405623",
+      "image_mobile": "@media-lib:88aaf06a-5ed6-4273-b2de-4a4f87201730",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    },
+    "slide_2": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver bolsas escolares",
+        "link": "/bolsas/bolsas-escolares/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Volta às aulas com mochila nova"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "Modelos coloridos, com bolso na frente para o estojo."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:379b1405-6926-4f87-bb9b-68cf0b95b9bc",
+      "image_mobile": "@media-lib:e440dc5d-3a2d-4b2b-a18b-13eb15d8131d",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    },
+    "slide_3": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "custom_background_color": "#FFFFFF",
+        "custom_text_color": "#000000",
+        "label": "Ver bolsas masculinas",
+        "link": "/bolsas/bolsas-masculinas/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Bolsas masculinas para o trabalho"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "Pasta executiva, pasta carteiro e mochila."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:06c096f3-b45a-4a79-9196-e3ab5fa45b1e",
+      "image_mobile": "@media-lib:4e7641a5-6889-4fa0-bdc7-77a07582c127",
+      "show_overlay": false,
+      "text_color": "#FFFFFF",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    },
+    "slide_4": {
+     "block_order": [
+      "heading",
+      "text",
+      "button"
+     ],
+     "blocks": {
+      "button": {
+       "settings": {
+        "label": "Ver malas de viagem",
+        "link": "/malas-de-viagem/",
+        "size": "big",
+        "variant": "primary"
+       },
+       "type": "button"
+      },
+      "heading": {
+       "settings": {
+        "custom_font_size": 52,
+        "custom_mobile_font_size": 28,
+        "mobile_font_size": true,
+        "size": "custom",
+        "title": "Arrume as malas"
+       },
+       "type": "heading"
+      },
+      "text": {
+       "settings": {
+        "size": "paragraph_big",
+        "text": "Mala de rodinha para a viagem longa, bolsa de viagem para o fim de semana."
+       },
+       "type": "text"
+      }
+     },
+     "settings": {
+      "alignment": "start",
+      "alignment_vertical": "center",
+      "gap": 16,
+      "horizontal_padding": 48,
+      "image": "@media-lib:2a50eeaa-4a45-4916-a36c-1ce70bbec18a",
+      "image_mobile": "@media-lib:55f58544-b999-41b7-a350-c7c13fdbf43a",
+      "show_overlay": false,
+      "text_color": "#000000",
+      "use_mobile_image": true,
+      "vertical_padding": 48
+     },
+     "type": "slide"
+    }
+   },
+   "settings": {
+    "auto_height": false,
+    "autoplay": true,
+    "autoplay_speed": 6,
+    "height_full": 75,
+    "section_width": "full"
+   },
+   "type": "slideshow"
+  },
+  "sobre": {
+   "block_order": [
+    "conteudo"
+   ],
+   "blocks": {
+    "conteudo": {
+     "block_order": [
+      "image",
+      "text_group"
+     ],
+     "blocks": {
+      "image": {
+       "settings": {
+        "image": "@media-lib:7665a6a6-cbab-4ccd-8ad1-0ff3b4bb6ce7",
+        "width": "fill"
+       },
+       "type": "image"
+      },
+      "text_group": {
+       "block_order": [
+        "heading",
+        "text",
+        "button"
+       ],
+       "blocks": {
+        "button": {
+         "settings": {
+          "label": "Fale com a gente",
+          "link": "/contato/",
+          "size": "medium",
+          "variant": "secondary"
+         },
+         "type": "button"
+        },
+        "heading": {
+         "settings": {
+          "size": "h3",
+          "title": "Três lojas no Centro de Itaberaba"
+         },
+         "type": "heading"
+        },
+        "text": {
+         "settings": {
+          "size": "paragraph",
+          "text": "<p>A Arte Bolsas & Acessórios tem lojas em outras cidades da região, e este site atende pelas três de Itaberaba: Rua Ramiro Pimentel, 157, Rua Flávio Silvany, 93, e Av. Getúlio Vargas, 335.</p><p>Aqui no site estão as mesmas peças das prateleiras. Você compra de casa e escolhe entre receber no endereço ou retirar na loja mais perto.</p>"
+         },
+         "type": "text"
+        }
+       },
+       "settings": {
+        "alignment": "start",
+        "gap": 16,
+        "horizontal_padding": 40,
+        "vertical_padding": 40
+       },
+       "type": "text-group"
+      }
+     },
+     "settings": {
+      "gap": 0
+     },
+     "type": "image-with-text"
+    }
+   },
+   "settings": {
+    "background_color": "#FFFFFF",
+    "section_width": "page",
+    "vertical_padding": 48
+   },
+   "type": "image-with-text"
   }
  }
 }

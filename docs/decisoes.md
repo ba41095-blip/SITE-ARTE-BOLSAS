@@ -2,6 +2,19 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-26: Azul secundário, foto da loja e "Adicione também" no carrinho
+
+- **Cores:** letreiro sempre preto, em todas as páginas (branco no rodapé preto). `#3E4293` é a cor secundária: barra de anúncio, botões, links, descontos e selos. A versão azul do letreiro (`assets/marca/logo-azul-branca.png`) não é usada.
+- **Botões:** cantos de 15px. Em campos com botão colado (CEP, e-mail), só as pontas de fora são arredondadas.
+- **Produtos abaixo de R$ 30:** só aparecem no carrinho, no bloco "Adicione também" (gaveta e página do carrinho). Para escolher o que entra, basta pôr o produto na categoria **Adicione também** e tirar das outras. O bloco mostra até 4, ignora o que já está no carrinho e só aceita produto sem variação. A categoria fica fora do menu; os produtos ficam fora de prateleiras, listas e busca. Quem buscar um deles pelo nome não vê resultado. Código em `temas/segundo-site-categorias/blocos/adicione-tambem.html`.
+- **Ao comprar, a gaveta do carrinho abre** (antes, só um aviso), para a oferta ser vista.
+- **Fotos de produto:** todas em 1200 x 1200 webp. As 8 fora do padrão foram refeitas e os produtos recriados, porque o conector só adiciona imagens. A "Bolsa Sacola Creme" virou "Bolsa de Mão Cinza com Zíper". Mais 5 produtos `demo`: necessaire, kit de pincéis, esmalte, piranha e xuxinha. Total: 51.
+- **Página inicial:** saiu a faixa "Uma mala ou o kit com 3"; sombras refeitas nos departamentos e na faixa escolar; foto da fachada em "Três lojas no Centro de Itaberaba"; carrossel 9:16 "Veja a loja de perto".
+- **Fotos da loja** (`assets/fotos-loja/`): reais, enviadas pela loja ou do Instagram dela. A fachada foi recortada para tirar os vizinhos, ampliada por IA (letreiro conferido com o original) e teve as placas das motos borradas.
+- **Outras lojas:** a rede tem lojas em outras cidades da região; o site cita só as três de Itaberaba.
+- **Teste de compra:** a loja recusa (403) o navegador automatizado com identificação padrão. Usar a identificação de um navegador comum.
+- Adobe Stock (licença gratuita) das fotos novas: bolsa cinza 182013894, esmalte 947679310, necessaire 583653700, pincéis 386255796, piranha 475748596, xuxinha 532671622.
+
 ## 2026-12-26: Cabeçalho do celular e barra de anúncio
 
 - **Pedido:** barra de anúncio animada com 3 frases, uma a cada 5 segundos; cabeçalho do celular no estilo da Puket; categorias só dentro do menu no celular.

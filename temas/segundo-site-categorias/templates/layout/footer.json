@@ -2,9 +2,30 @@
  "name": "t:names.footer",
  "order": [
   "newsletter",
-  "footer"
+  "footer",
+  "adicione_tambem"
  ],
  "sections": {
+  "adicione_tambem": {
+   "block_order": [
+    "codigo"
+   ],
+   "blocks": {
+    "codigo": {
+     "settings": {
+      "code": "<style>\n.ab-up{padding:16px 0;margin:8px 0 16px;border-top:1px solid #EEEEEE}\n.ab-up-t{margin:0 0 12px;font-size:16px;font-weight:600;line-height:1.3;color:#000000}\n.ab-up-l{list-style:none;margin:0;padding:0;display:grid;gap:10px}\n.ab-up-i{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;color:#000000}\n.ab-up-i img{display:block;width:64px;height:64px;object-fit:cover;border-radius:8px;background:#F4F4F4}\n.ab-up-n{display:block;font-size:14px;line-height:1.3}\n.ab-up-p{display:block;margin-top:2px;font-size:14px;font-weight:600}\n.ab-up-b{min-height:44px;padding:0 16px;border:1px solid #3E4293;border-radius:15px;background:#FFFFFF;color:#3E4293;font:inherit;font-size:14px;font-weight:600;cursor:pointer}\n.ab-up-b:hover,.ab-up-b:focus-visible{background:#3E4293;color:#FFFFFF}\n.ab-up-b[disabled]{opacity:.6;cursor:default}\n.ab-up-e{margin:10px 0 0;font-size:14px;color:#B00020}\n@media (min-width:768px){#shoppingCartPage .ab-up-l{grid-template-columns:1fr 1fr;gap:16px 24px}}\n</style>\n<script>\n(function(){\nif(window.abUpsell)return;window.abUpsell=1;\nvar CAT='/adicione-tambem/',KEY='abUpsell1',MAX=4,items=[],busy=false;\nvar tema=new URLSearchParams(location.search).get('theme_installation_id');\nfunction path(u){try{return new URL(u,location.origin).pathname.replace(/\\/$/,'')}catch(e){return''}}\nfunction el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n}\nfunction ler(html){\n var d=new DOMParser().parseFromString(html,'text/html'),out=[],visto={};\n d.querySelectorAll('.js-item-product[data-product-id][data-variants]').forEach(function(p){\n  try{\n   var id=p.getAttribute('data-product-id'),vs=JSON.parse(p.getAttribute('data-variants')),v=vs[0],a=p.querySelector('a[href*=\"/produtos/\"]'),n=p.querySelector('.js-item-name');\n   if(visto[id]||!a||!v)return;visto[id]=1;\n   var img=p.querySelector('img');\n   out.push({id:id,ok:vs.length===1&&v.available,nome:(n?n.textContent:(a.getAttribute('title')||(img&&img.alt)||'')).trim(),preco:v.promotional_price_short||v.price_short,img:(v.image_url||'').replace('-1024-1024','-240-0'),url:path(a.getAttribute('href'))});\n  }catch(e){}\n });\n return out;\n}\nfunction esconder(){\n if(path(location.pathname)===path(CAT)||!items.length)return;\n var s=document.getElementById('ab-up-css')||document.head.appendChild(el('style'));s.id='ab-up-css';\n s.textContent=items.map(function(i){var q='.js-item-product[data-product-id=\"'+i.id+'\"]';return q+',.swiper-slide:has('+q+')'}).join(',')+'{display:none!important}';\n}\nfunction desenhar(){\n document.querySelectorAll('.js-ajax-cart-list').forEach(function(l){\n  var box=l.parentNode.querySelector(':scope > .ab-up'),no=[];\n  l.querySelectorAll('a[href*=\"/produtos/\"]').forEach(function(a){no.push(path(a.getAttribute('href')))});\n  var op=no.length?items.filter(function(i){return i.ok&&no.indexOf(i.url)<0}).slice(0,MAX):[];\n  var k=op.map(function(i){return i.id}).join();\n  if(box&&box.dataset.k===k)return;\n  if(box)box.remove();\n  if(!op.length)return;\n  box=el('section','ab-up');box.dataset.k=k;box.setAttribute('aria-label','Adicione também');\n  box.appendChild(el('p','ab-up-t','Adicione também'));\n  var ul=box.appendChild(el('ul','ab-up-l'));\n  op.forEach(function(i){\n   var li=ul.appendChild(el('li','ab-up-i')),im=li.appendChild(el('img'));\n   im.src=i.img;im.alt='';im.width=64;im.height=64;im.loading='lazy';\n   var t=li.appendChild(el('span'));t.appendChild(el('span','ab-up-n',i.nome));t.appendChild(el('span','ab-up-p',i.preco));\n   var b=li.appendChild(el('button','ab-up-b','Adicionar'));b.type='button';b.setAttribute('aria-label','Adicionar '+i.nome);\n   b.onclick=function(){comprar(i,b,box)};\n  });\n  l.insertAdjacentElement('afterend',box);\n });\n}\nfunction erro(b,box){busy=false;b.disabled=false;b.textContent='Adicionar';var e=box.querySelector('.ab-up-e')||box.appendChild(el('p','ab-up-e'));e.setAttribute('role','alert');e.textContent='Não deu para adicionar agora. Tente de novo.'}\nfunction comprar(i,b,box){\n if(busy)return;busy=true;b.disabled=true;b.textContent='Adicionando';\n var f=el('form');f.method='post';f.action='/comprar/';f.style.display='none';\n f.innerHTML='<input type=\"hidden\" name=\"add_to_cart\" value=\"'+Number(i.id)+'\"><input type=\"hidden\" name=\"quantity\" value=\"1\"><input type=\"submit\" class=\"js-addtocart\" value=\"\">';\n document.body.appendChild(f);\n var naPagina=!!document.getElementById('shoppingCartPage'),LSx=window.LS;\n if(!naPagina&&LSx&&LSx.addToCartEnhanced){\n  LSx.addToCartEnhanced(f,'','','',true,function(){busy=false;f.remove();setTimeout(desenhar,50)},function(){f.remove();erro(b,box)});\n }else{f.submit()}\n}\nfunction iniciar(){\n esconder();desenhar();\n document.querySelectorAll('.js-ajax-cart-list').forEach(function(l){new MutationObserver(desenhar).observe(l,{childList:true,subtree:true})});\n}\ntry{var c=JSON.parse(sessionStorage.getItem(KEY));if(c&&Date.now()-c.t<300000)items=c.i}catch(e){}\nesconder();\nvar pronto=items.length?Promise.resolve():fetch(CAT+(tema?'?theme_installation_id='+encodeURIComponent(tema):''),{credentials:'same-origin'}).then(function(r){return r.ok?r.text():''}).then(function(h){items=ler(h);try{sessionStorage.setItem(KEY,JSON.stringify({t:Date.now(),i:items}))}catch(e){}});\npronto.then(function(){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',iniciar);else iniciar()}).catch(function(){});\n})();\n</script>",
+      "width": "fill"
+     },
+     "type": "code"
+    }
+   },
+   "settings": {
+    "gap": 0,
+    "horizontal_padding": 0,
+    "vertical_padding": 0
+   },
+   "type": "custom"
+  },
   "footer": {
    "block_order": [
     "row_main",
@@ -58,35 +79,6 @@
       "menu_1"
      ],
      "blocks": {
-      "institutional": {
-       "settings": {
-        "description": "Bolsas, acessórios e beleza com preço justo. 3 lojas no Centro de Itaberaba (BA).",
-        "logo_height": 40,
-        "show_contact": true
-       },
-       "type": "footer-institutional"
-      },
-      "menu_1": {
-       "settings": {
-        "menu": "navigation",
-        "title": "Navegue"
-       },
-       "type": "footer-menu"
-      },
-      "menu_2": {
-       "settings": {
-        "menu": "navigation",
-        "title": "t:defaults.footer.menu_2_title"
-       },
-       "type": "footer-menu"
-      },
-      "menu_3": {
-       "settings": {
-        "menu": "navigation",
-        "title": "t:defaults.footer.menu_3_title"
-       },
-       "type": "footer-menu"
-      },
       "departamentos": {
        "block_order": [
         "titulo",
@@ -114,6 +106,14 @@
        },
        "type": "group"
       },
+      "institutional": {
+       "settings": {
+        "description": "Bolsas, acessórios e beleza com preço justo. 3 lojas no Centro de Itaberaba (BA).",
+        "logo_height": 40,
+        "show_contact": true
+       },
+       "type": "footer-institutional"
+      },
       "lojas": {
        "block_order": [
         "titulo",
@@ -140,6 +140,27 @@
         "gap": 16
        },
        "type": "group"
+      },
+      "menu_1": {
+       "settings": {
+        "menu": "navigation",
+        "title": "Navegue"
+       },
+       "type": "footer-menu"
+      },
+      "menu_2": {
+       "settings": {
+        "menu": "navigation",
+        "title": "t:defaults.footer.menu_2_title"
+       },
+       "type": "footer-menu"
+      },
+      "menu_3": {
+       "settings": {
+        "menu": "navigation",
+        "title": "t:defaults.footer.menu_3_title"
+       },
+       "type": "footer-menu"
       }
      },
      "settings": {
