@@ -9,6 +9,7 @@ Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decis
 - **Celular:** menu, letreiro centralizado, conta e sacola na primeira linha; busca aberta embaixo. O menu lista as 7 categorias, com os tipos de bolsa abaixo de Bolsas.
 - **Computador:** continua com as categorias embaixo do letreiro.
 - **Antes de publicar:** em 2026-12-26 a loja não tinha nenhuma promoção de frete grátis, nem ponto de retirada. Configurar no painel ou trocar os textos.
+- **Regra do frete grátis (2026-12-26):** toda a Bahia, em qualquer compra, sem valor mínimo. Falta ativar na loja.
 - As categorias do menu do celular são fixas (seções `menu_bolsas` e `menu_categorias`). Categoria nova precisa ser incluída ali, ou montar o menu no painel e apagar o trecho `CABECALHO NO CELULAR`.
 - Captura em `docs/referencias/rascunho/cabecalho-celular.png`.
 
