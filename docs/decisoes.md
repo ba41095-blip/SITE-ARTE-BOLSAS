@@ -2,6 +2,16 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-26: Cabeçalho do celular e barra de anúncio
+
+- **Pedido:** barra de anúncio animada com 3 frases, uma a cada 5 segundos; cabeçalho do celular no estilo da Puket; categorias só dentro do menu no celular.
+- **Barra preta:** "Frete grátis para toda a Bahia", "10% de desconto no Pix" e "Cuidado com sites e perfis falsos". Vale para computador e celular. No editor, a velocidade é 6, que na prática dá 5,1 s por frase. "Retire grátis em uma das 3 lojas" saiu da barra e continua na faixa de vantagens.
+- **Celular:** menu, letreiro centralizado, conta e sacola na primeira linha; busca aberta embaixo. O menu lista as 7 categorias, com os tipos de bolsa abaixo de Bolsas.
+- **Computador:** continua com as categorias embaixo do letreiro.
+- **Antes de publicar:** em 2026-12-26 a loja não tinha nenhuma promoção de frete grátis, nem ponto de retirada. Configurar no painel ou trocar os textos.
+- As categorias do menu do celular são fixas (seções `menu_bolsas` e `menu_categorias`). Categoria nova precisa ser incluída ali, ou montar o menu no painel e apagar o trecho `CABECALHO NO CELULAR`.
+- Captura em `docs/referencias/rascunho/cabecalho-celular.png`.
+
 ## 2026-12-26: O segundo site é a versão atual
 
 - **Decisão:** o rascunho "Site arte bolsas padrao" (`15181268`) é a versão atual da loja. Todo o trabalho segue nele.
