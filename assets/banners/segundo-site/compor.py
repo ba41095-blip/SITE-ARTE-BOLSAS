@@ -27,15 +27,26 @@ def estudio(W,H,luz=(.66,.5),chao=None):
     c=np.array([226,226,229.])*(1-k)+np.array([245,245,246.])*k
     if chao:t=np.clip((yy-chao)/24,0,1)[...,None];c-=t*np.array([10,10,10.])
     c+=np.random.default_rng(1).normal(0,.8,(H,W))[...,None];return Image.fromarray(np.clip(c,0,255).astype('uint8'))
+def sombra(tam,pe,x,base,alt):
+    "contato firme sob os pontos de apoio, meia sombra e difusa larga; luz vem da esquerda"
+    W,H=tam;w=len(pe);T=np.zeros((H,W))
+    def cam(esc,dx,y,h,blur,op):
+        n=max(int(w*esc),2);c=np.interp(np.linspace(0,w-1,n),np.arange(w),pe);c=np.convolve(c,np.ones(9)/9,'same')
+        L=np.zeros((H,W));x0=int(x+w/2-n/2+dx);yy=np.arange(H);t=np.clip(1-((yy-y)/(h/2))**2,0,1)**.5
+        xa,xb=max(x0,0),min(x0+n,W);L[:,xa:xb]=t[:,None]*c[None,xa-x0:xb-x0]
+        return np.asarray(Image.fromarray((L*255).astype('uint8')).filter(ImageFilter.GaussianBlur(blur))).astype(float)/255*op
+    k=alt/560
+    for q in ((.99,0,base-1,12*k,4*k,.62),(1.0,10*k,base+6*k,34*k,13*k,.36),(1.06,26*k,base+14*k,80*k,34*k,.24)):T=1-(1-T)*(1-cam(*q))
+    return T[...,None]
 def mult(bg,slug,cx,base,alt):
     im=Image.open(P+slug+'.jpg').convert('RGB');a=np.asarray(im).astype(float);m=np.abs(a-244).max(2)>14
     ys,xs=np.where(m);q=lambda v,p:int(np.percentile(v,p));bb=(max(xs.min()-6,0),max(ys.min()-6,0),min(xs.max()+6,1200),min(ys.max()+6,1200))
     im=im.crop(bb);im=im.resize((round(im.width*alt/im.height),alt),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1,30,2))
     x=int(cx-im.width/2);y=base-alt;B=np.asarray(bg).astype(float);x0,y0=max(x,0),max(y,0);x1,y1=min(x+im.width,bg.width),min(y+alt,bg.height)
     f=np.clip(np.asarray(im).astype(float)/243.5,0,1)[y0-y:y1-y,x0-x:x1-x]
-    from PIL import ImageDraw
-    s=Image.new('L',bg.size,0);ImageDraw.Draw(s).ellipse((x+im.width*.06,base-22,x+im.width*.94,base+16),fill=120);s=np.asarray(s.filter(ImageFilter.GaussianBlur(14))).astype(float)[...,None]/255
-    B=B*(1-s*.75);B[y0:y1,x0:x1]*=f;return Image.fromarray(np.clip(B,0,255).astype('uint8')),im.width
+    m2=(np.asarray(im).astype(float).min(2)<215).astype(float);pe=m2[-max(int(alt*.07),8):].max(0)  # colunas que encostam no chao
+    s=sombra(bg.size,pe,x,base,alt)
+    B=B*(1-s*np.array([1.,.98,.92]));B[y0:y1,x0:x1]*=f;return Image.fromarray(np.clip(B,0,255).astype('uint8')),im.width
 def linha(W,H,itens,base,x0,x1,luz,chao):
     "distribui os produtos entre x0 e x1 com respiro igual"
     ws=[]
@@ -67,8 +78,6 @@ def todos():
     # faixas
     sv(linha(2400,760,[('escolar-celeste',480),('escolar-colorida',530),('escolar-laranja',500)],680,950,2330,(.7,.5),600),'faixa-escolares-desktop')
     sv(linha(1080,1200,[('escolar-celeste',500),('escolar-colorida',560)],1110,60,1020,(.5,.65),1000),'faixa-escolares-celular')
-    sv(linha(2400,760,[('mala-roxa',500),('kit-malas-pretas',570),('mala-prata',540)],690,980,2310,(.7,.5),620),'faixa-malas-desktop')
-    sv(linha(1080,1200,[('mala-roxa',560),('mala-prata',620),('mala-grafite',560)],1120,50,1030,(.5,.65),1000),'faixa-malas-celular')
     im=sz(ab('511571757'),w=1860).crop((0,150,1860,910));c=Image.new('RGB',(2400,760),(214,214,216));m=np.clip((np.arange(1860)-20)/420,0,1);m=(m*m*(3-2*m)*255).astype('uint8');c.paste(im,(540,0),Image.fromarray(np.tile(m,(760,1))));sv(c,'faixa-joias-desktop')
     for n,s,a in[('dep-femininas','bolsa-sino-caramelo',640),('dep-masculinas','pasta-lona-couro',560),('dep-viagem','bolsa-viagem-azul',480),('dep-escolares','escolar-colorida',660),('dep-joias','argolas',460)]:
         sv(mult(estudio(900,900,(.5,.45),700),s,450,770 if a>470 else 700,a)[0],n)
