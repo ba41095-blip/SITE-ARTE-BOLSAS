@@ -2,6 +2,14 @@
 
 Memória do projeto que sobrevive entre sessões na nuvem. Uma entrada por decisão, a mais recente no topo.
 
+## 2026-12-26: O segundo site é a versão atual
+
+- **Decisão:** o rascunho "Site arte bolsas padrao" (`15181268`) é a versão atual da loja. Todo o trabalho segue nele.
+- **Endereço:** https://lojadoap8wj7pj9yn.lojavirtualnuvem.com.br/ sem parâmetro ainda mostra aos visitantes o Ipanema publicado (`15175819`), sem as seções novas. A versão atual só aparece com `?theme_installation_id=15181268` ou no navegador que está em modo de prévia (barra "Rascunho"). Para trocar, publicar no painel, em Temas.
+- **Correção:** ao rolar para baixo e voltar quase ao topo, sobrava uma fresta de até 30 px entre o menu e a linha cinza dos tipos de bolsa. O tema recolhia a faixa preta cedo demais. Trecho `CABECALHO FIXO` no CSS do tema.
+- **Testado com os scripts do tema** (`ftp-cdn.mitiendanube.com` liberado no ambiente): setas e troca automática do carrossel funcionam. No celular, a troca só começa depois do primeiro toque, por escolha do tema. Os 4 tipos de bolsa aparecem no menu do celular.
+- **Ainda não testado:** carrinho com itens e finalização da compra.
+
 ## 2026-12-25: Uma seção por categoria, banners novos e catálogo de demonstração
 
 - **Pedido:** deixar o segundo site (`15181268`) mais completo, com banners melhores, uma seção para cada categoria e mais produtos simulados. Categorias novas: bolsas de viagem, masculinas, femininas, escolares e joias.

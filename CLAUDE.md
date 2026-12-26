@@ -6,12 +6,12 @@ Loja virtual da **Arte Bolsas & Acessórios** (Itaberaba, BA, 3 lojas físicas) 
 
 Atue como **especialista em desenvolvimento de e-commerce na Nuvemshop e na Shopify**. A loja é e continua na Nuvemshop. O conhecimento de Shopify (Liquid, Online Store 2.0, boas práticas de CRO de lojas de moda) serve como referência de padrões, nunca como sugestão de migrar.
 
-## A loja (estado em 2026-12-25)
+## A loja (estado em 2026-12-26)
 
 - Site de referência visual escolhido pela dona: https://joiaslumia.com (Lumiá, também Nuvemshop).
 - Conectada pelo conector **Nuvemshop** (ferramentas `mcp__Nuvemshop__*`). Leia `get_store_info` e `list_themes` antes de agir.
 - Tema publicado: **Ipanema** (seções, variante Clothing-2). Catálogo: 46 produtos de demonstração (etiqueta `demo`), a apagar antes do lançamento. 11 categorias; as bolsas femininas, masculinas, de viagem e escolares ficam dentro de Bolsas.
-- **Dois rascunhos. O foco é o segundo:** "Site arte bolsas padrao" (`15181268`), tema antigo em preto e branco com o letreiro original. É nele que o trabalho continua. "Arte Bolsas: layout Lumiá (rascunho)" (`15176930`), o laranja, fica parado: só editar a pedido. A versão laranja com a modelo está guardada em `temas/laranja-com-modelo/`. A loja está no limite de temas (3).
+- **Versão atual: "Site arte bolsas padrao" (`15181268`)**, em preto e branco com o letreiro original. É nela que todo o trabalho continua. Ainda é rascunho: o endereço da loja sem parâmetro mostra aos visitantes o Ipanema publicado. "Arte Bolsas: layout Lumiá (rascunho)" (`15176930`), o laranja, fica parado: só editar a pedido. A versão laranja com a modelo está guardada em `temas/laranja-com-modelo/`. A loja está no limite de temas (3).
 - Fluxo de tema: nunca editar o tema publicado. Trabalhar num rascunho (`clone_theme`), compartilhar a prévia (`get_theme_preview_url`), e quem publica é a dona da loja, pelo painel.
 - Pagamento e frete são configurados pela dona no painel. Não nomeie provedores de pagamento ou frete em textos da loja.
 
